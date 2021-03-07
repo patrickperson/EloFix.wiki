@@ -38,12 +38,11 @@ Formação: Engenharia Elétrica, ênfase em Computação (2021)/ FEI, São Bern
 ### *Experiência profissional:*
 
 * Estágio em Engenharia/ Siemens Energy do Brasil Ltda/ Período de estágio: 13/01/2020 – Até o momento
-<br>
 
 * Auxiliar Administrativo/ Conibase Comercia Materiais Construcao Ltda/ Período: Set 2013 – Jan 2014
-<br>
 
 Atuou em iniciação científica pelo Centro Universitário FEI, atuando na área de transistores MOS e radiação de eventos de efeitos isolados (SEE), analisando o comportamento da corrente elétrica com a incidência de radiação para diferentes íons. Treinamento profissional em Excel VBA, Lean Six Sigma White Belt, Power BI e gerenciamento e manutenção de equipamentos rotativos. Formação complementada para programação em Java, Python, C, C++, Assembly e VBA.
+
 <br>
 
 ## [Patrick de Sousa Pessoa](https://www.linkedin.com/in/patrick-de-sousa-pessoa-03b881182/)
