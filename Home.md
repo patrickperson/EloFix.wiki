@@ -47,9 +47,14 @@ Atuou em iniciação científica pelo Centro Universitário FEI, atuando na áre
 
 ## [Patrick de Sousa Pessoa](https://www.linkedin.com/in/patrick-de-sousa-pessoa-03b881182/)
 21 anos / Estagiário / Huawei Brasil- São Paulo/SP
+<br>
 
-Formação: Engenharia Elétrica / FEI, São Bernardo do Campo
-Experiência internacional: Salamanca(espanha) e Bonston(EUA).
+**### Formação: Engenharia Elétrica / FEI, São Bernardo do Campo**
+<br>
+
+**Experiência internacional:** Salamanca(espanha) e Bonston(EUA).
 Idiomas: Inglês, espanhol.
-Experiência Acadêmica: Iniciação científica voltada ao desenvolvimento de sensores de movimento, e análise geral de princípio de funcioanmento de sensores gerais, como de temperatura, luz e toque.
+<br>
+
+**Experiência Acadêmica:** Iniciação científica voltada ao desenvolvimento de sensores de movimento, e análise geral de princípio de funcioanmento de sensores gerais, como de temperatura, luz e toque.
 Descrição: Aluno de engenharia elétrica, com grande vontade de aprender e desenvolver dispositivos voltados à elétrica/programação no geral. Experiência em desenvolvimento de  dashboards de power BI e desenvolvimento de macros em excel. Além disso, a experiencia universitária promoveu a aprendizagem de linguagens como: C++, Python, VHDL e Assembly.
