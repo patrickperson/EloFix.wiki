@@ -7,7 +7,10 @@ Formação: Engenharia Elétrica, ênfase em Computação (2021)/ FEI, São Bern
 
 ***
 
-**Experiência internacional:** Salamanca(Espanha) e Boston(EUA).
+**Experiência internacional:
+* Universidade de Salamanca(Espanha) (3 semanas);
+* Simulação das Nações Unidas (ONU) - Boston,EUA (2 semanas).
+<br>
 Idiomas: Inglês, espanhol.
 
 ***
