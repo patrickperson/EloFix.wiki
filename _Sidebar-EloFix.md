@@ -1,15 +1,17 @@
-EloFix
+ELOFIX SOLUÇÕES DE MANUTENCAO MATERIAIS ELETRONICOS LTDA
 
-[Home](https://github.com/patrickperson/EloFix/wiki)
-Descrição
-Equipe
-Lista de Atividades de Negócio
-Processos do Negócio
-Video explicativo
+* [Home](https://github.com/patrickperson/EloFix/wiki)
+* Descrição
+* Equipe
+* Lista de Atividades de Negócio
+* Processos do Negócio
+* Video explicativo
+<br>
+
 Diagramas
+* Casos de Uso
+* Diagrama de Classes
 
-Casos de Uso
-Diagrama de Classes
 Especificações
 
 Especificação | UC001 Fazer Agendamento
