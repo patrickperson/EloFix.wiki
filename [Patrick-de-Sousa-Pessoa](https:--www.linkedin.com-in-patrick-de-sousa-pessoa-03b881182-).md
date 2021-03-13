@@ -7,7 +7,7 @@ Formação: Engenharia Elétrica, ênfase em Computação (2021)/ FEI, São Bern
 
 ***
 
-**Experiência internacional:
+### Experiência internacional:
 * Universidade de Salamanca(Espanha) (3 semanas);
 * Simulação das Nações Unidas (ONU) - Boston,EUA (2 semanas).
 <br>
@@ -15,7 +15,11 @@ Idiomas: Inglês, espanhol.
 
 ***
 
-**Experiência Acadêmica:** Iniciação científica voltada ao desenvolvimento de sensores de movimento, e análise geral de princípio de funcionamento de sensores gerais, como de temperatura, luz e toque.
+### Experiência Acadêmica:
+<br>
+Iniciação científica voltada ao desenvolvimento de sensores de movimento, e análise geral de princípio de funcionamento de sensores gerais, como de temperatura, luz e toque.
+* Iniciação Científica 2018 - Tecido Touch
+* Iniciação Científica 2018 - Desenvolvimento de Módulo de Braço Robótico Baseado no Robô DaVinci
 
 ***
 
