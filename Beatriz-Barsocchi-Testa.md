@@ -2,7 +2,7 @@
 Formação: Engenharia Elétrica, ênfase em Computação (2021) / FEI, São Bernardo do Campo, SP, Brasil.
 <br>
 
-[LinkedIn](https:  www.linkedin.com in beatriz barsocchi testa )
+[LinkedIn](https://www.linkedin.com/in/beatriz-barsocchi-testa/)
 <br>
 
 ### *Experiência Profissional:*
