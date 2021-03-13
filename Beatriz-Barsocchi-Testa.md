@@ -9,7 +9,7 @@ Formação: Engenharia Elétrica, ênfase em Computação (2021) / FEI, São Ber
 
 ***
 
-* **Estágio em Engenharia / Nome ZF Group / Período de Estágio: 03/02/2020 até o momento**
+* **Estágio em Engenharia / SCANIA Latin América / Período de Estágio: 03/02/2020 até o momento**
 
 Funções: Atuação na Transformação Digital
 Área: SPS Office (Sistema de Produção SCANIA)
