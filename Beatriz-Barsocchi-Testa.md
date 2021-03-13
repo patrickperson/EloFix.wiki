@@ -1,5 +1,7 @@
 21 anos / Estagiária / SCANIA Latin América- São Bernardo do Campo/SP
 Formação: Engenharia Elétrica, ênfase em Computação (2021) / FEI, São Bernardo do Campo, SP, Brasil.
+<br>
+
 [LinkedIn](https:  www.linkedin.com in beatriz barsocchi testa )
 <br>
 
@@ -33,4 +35,4 @@ Nome do Projeto: Estabilizador de Tensão Portátil para Equipamentos de Testes 
 
 Execução do trabalho de Iniciação Científica intitulado "SIMULAÇÃO E CARACTERIZAÇÃO DA CURVA CARACTERISTICA DO TRANSISTOR MOS (BSIM3V3) APLICADA À CONFIGURAÇÃO PSEUDORRESISTOR".
 
-<br>
+***
