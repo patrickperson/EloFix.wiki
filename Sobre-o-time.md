@@ -11,7 +11,7 @@ Formação: Engenharia Elétrica, ênfase em Computação (2021) / FEI, São Ber
 <br>
 
 
-## [Jonathan Fellipe Francisco Batista](https://www.linkedin.com/in/jonathan-fellipe-b4426716a/)
+## [Jonathan Fellipe Francisco Batista](https://www.linkedin.com/in/jonathan-fellipe-b4426716a)
 21 anos/ Estagiário / Siemens Energy do Brasil Ltda – São Paulo, SP. 
 Área: Vendas e Propostas para equipamentos rotativos
 
