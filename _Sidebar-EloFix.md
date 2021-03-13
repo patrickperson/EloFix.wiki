@@ -15,20 +15,20 @@ Diagramas
 
 Especificações
 
-Especificação | UC001 Fazer Agendamento
-Especificação | UC002 Controlar Agendamentos
-Especificação | UC003 Consultar Informações
+* Especificação | UC001 Fazer Agendamento
+* Especificação | UC002 Controlar Agendamentos
+* Especificação | UC003 Consultar Informações
 <br>
 
-* Protótipos
+Protótipos
 
-Protótipo de Tela | UC001
-Protótipo de Tela | UC002
-Protótipo de Tela | UC003
+* Protótipo de Tela | UC001
+* Protótipo de Tela | UC002
+* Protótipo de Tela | UC003
 <br>
 
-* Diagramas de Sequência
+Diagramas de Sequência
 
-Diagrama de Sequência | UC001
-Diagrama de Sequência | UC002
-Diagrama de Sequência | UC003
+* Diagrama de Sequência | UC001
+* Diagrama de Sequência | UC002
+* Diagrama de Sequência | UC003
