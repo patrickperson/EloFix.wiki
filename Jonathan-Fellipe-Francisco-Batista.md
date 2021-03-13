@@ -1,11 +1,11 @@
 21 anos/ Estagiário / Siemens Energy do Brasil Ltda – São Paulo, SP. 
-Área: Vendas e Propostas para equipamentos rotativos
+> Área: Vendas e Propostas para equipamentos rotativos
 <br>
 
 [LinkedIn](https://www.linkedin.com/in/jonathan-fellipe-b4426716a/)
 <br>
 
-### ## # Formação: 
+### Formação: 
 Engenharia Elétrica, ênfase em Computação (2021)/ FEI, São Bernardo do Campo, SP, Brasil.
 
 ***
