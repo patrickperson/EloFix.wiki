@@ -15,9 +15,16 @@ Idiomas: Inglês, espanhol.
 
 ***
 
+### Experiência Profissional:
+<br>
+
+
+***
+
 ### Experiência Acadêmica:
 <br>
 Iniciação científica voltada ao desenvolvimento de sensores de movimento, e análise geral de princípio de funcionamento de sensores gerais, como de temperatura, luz e toque.
+<br>
 * Iniciação Científica 2018 - Tecido Touch
 * Iniciação Científica 2018 - Desenvolvimento de Módulo de Braço Robótico Baseado no Robô DaVinci
 
