@@ -11,18 +11,23 @@ ELOFIX SOLUÇÕES DE MANUTENCAO MATERIAIS ELETRONICOS LTDA
 Diagramas
 * Casos de Uso
 * Diagrama de Classes
+<br>
 
 Especificações
 
 Especificação | UC001 Fazer Agendamento
 Especificação | UC002 Controlar Agendamentos
 Especificação | UC003 Consultar Informações
-Protótipos
+<br>
+
+* Protótipos
 
 Protótipo de Tela | UC001
 Protótipo de Tela | UC002
 Protótipo de Tela | UC003
-Diagramas de Sequência
+<br>
+
+* Diagramas de Sequência
 
 Diagrama de Sequência | UC001
 Diagrama de Sequência | UC002
