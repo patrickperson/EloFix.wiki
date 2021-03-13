@@ -1,8 +1,8 @@
 ELOFIX SOLUÇÕES DE MANUTENCAO MATERIAIS ELETRONICOS LTDA
 
 * [Home]
-* [Sobre o time](https://github.com/patrickperson/EloFix/wiki)
-* Equipe
+* [Sobre a Empresa]
+* [Equipe](https://github.com/patrickperson/EloFix/wiki)
 * Lista de Atividades de Negócio
 * Processos do Negócio
 * Video explicativo
