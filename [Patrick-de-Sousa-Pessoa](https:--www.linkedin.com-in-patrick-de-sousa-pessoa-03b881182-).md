@@ -21,8 +21,11 @@ Idiomas: Inglês, espanhol.
 
 * Estagiário/ Scania Latin America / Período do emprego: fev. de 2020 – dez. de 2020
 > Acompanhar projetos de incentivos do governo;
+<br>
 > Acompanhar interfaces com diversas áreas da empresa;
+<br>
 > Auxiliar o time no gerenciamento dos projetos;
+<br>
 > Prestar suporte na implementação de novas ideias para modernização dos processos existentes.
 
 ***
