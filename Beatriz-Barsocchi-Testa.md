@@ -18,10 +18,16 @@ Funções: Atuação na Transformação Digital
 
 Execução do trabalho de Iniciação Científica intitulado "CARACTERIZAÇÃO DA RESISTÊNCIA EFETIVA DO “PSEUDORRESISTOR” EM FUNÇÃO DA VARIAÇÃO DE TEMPERATURA".
 
+***
+
+
 * **Estágio de verão / ZF Group / Período de Estágio: 07/01/2019 à 31/01/2019**
 
 Nome do Projeto: Estabilizador de Tensão Portátil para Equipamentos de Testes Veiculares.
 Área: Engenharia do Produto
+
+
+***
 
 * **Estudante de Iniciação Científica / Centro Universitário FEI / nov. de 2017 – out. de 2018**
 
