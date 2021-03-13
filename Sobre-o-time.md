@@ -21,7 +21,7 @@ Formação: Engenharia Elétrica, ênfase em Computação (2021)/ FEI, São Bern
 
 <br>
 
-## [Patrick de Sousa Pessoa](https://www.linkedin.com/in/patrick-de-sousa-pessoa-03b881182/)
+## [Patrick de Sousa Pessoa](https://github.com/patrickperson/EloFix/wiki/Patrick-de-Sousa-Pessoa)
 <img src="https://github.com/patrickperson/EloFix/blob/a61c5ea2d47e357d6ec1f37ec36dfaa3b16fc2dc/Patrick.PNG
 " width="400">
 
