@@ -1,13 +1,18 @@
 21 anos / Estagiária / SCANIA Latin América- São Bernardo do Campo/SP
 Formação: Engenharia Elétrica, ênfase em Computação (2021) / FEI, São Bernardo do Campo, SP, Brasil.
+[LinkedIn](https:  www.linkedin.com in beatriz barsocchi testa )
 <br>
 
 ### *Experiência Profissional:*
+
+***
 
 * **Estágio em Engenharia / Nome ZF Group / Período de Estágio: 03/02/2020 até o momento**
 
 Funções: Atuação na Transformação Digital
 Área: SPS Office (Sistema de Produção SCANIA)
+
+***
 
 * **Estudante de Iniciação Científica / Centro Universitário FEI / fev. de 2019 – jan. de 2020**
 
