@@ -1,1 +1,1 @@
-![](https://github.com/patrickperson/EloFix/blob/8afbcd58b2619f49fe227de49d5e1b0c3ba08113/EloFix.PNG)
+![](https://github.com/patrickperson/EloFix/blob/10496ea01c97e89fecbf4ebdef88c6e7ce48f461/EloFix.PNG)
