@@ -4,26 +4,18 @@
 
 ## [Beatriz Barsocchi Testa](https://github.com/patrickperson/EloFix/wiki/Beatriz-Barsocchi-Testa)
 
-<img src="https://github.com/patrickperson/EloFix/blob/958a3ab7cdd2b5a45ccbe2342c581d7fc3a985c0/Beatriz.PNG" width="480">
+<img src="https://github.com/patrickperson/EloFix/blob/958a3ab7cdd2b5a45ccbe2342c581d7fc3a985c0/Beatriz.PNG" width="400">
 
 21 anos / Estagiária / SCANIA Latin América- São Bernardo do Campo/SP
 Formação: Engenharia Elétrica, ênfase em Computação (2021) / FEI, São Bernardo do Campo, SP, Brasil.
 <br>
 
 
-## [Jonathan Fellipe Francisco Batista](https://www.linkedin.com/in/jonathan-fellipe-b4426716a)
+## [Jonathan Fellipe Francisco Batista](https://github.com/patrickperson/EloFix/wiki/Jonathan-Fellipe-Francisco-Batista)
 21 anos/ Estagiário / Siemens Energy do Brasil Ltda – São Paulo, SP. 
-Área: Vendas e Propostas para equipamentos rotativos
-
 Formação: Engenharia Elétrica, ênfase em Computação (2021)/ FEI, São Bernardo do Campo, SP, Brasil.
 
-### *Experiência profissional:*
-
-* Estágio em Engenharia/ Siemens Energy do Brasil Ltda/ Período de estágio: 13/01/2020 – Até o momento
-
-* Auxiliar Administrativo/ Conibase Comercia Materiais Construcao Ltda/ Período: Set 2013 – Jan 2014
-
-Atuou em iniciação científica pelo Centro Universitário FEI, atuando na área de transistores MOS e radiação de eventos de efeitos isolados (SEE), analisando o comportamento da corrente elétrica com a incidência de radiação para diferentes íons. Treinamento profissional em Excel VBA, Lean Six Sigma White Belt, Power BI e gerenciamento e manutenção de equipamentos rotativos. Formação complementada para programação em Java, Python, C, C++, Assembly e VBA.
+<img src="https://github.com/patrickperson/EloFix/blob/a61c5ea2d47e357d6ec1f37ec36dfaa3b16fc2dc/Jonathan.PNG" width="400">
 
 <br>
 
