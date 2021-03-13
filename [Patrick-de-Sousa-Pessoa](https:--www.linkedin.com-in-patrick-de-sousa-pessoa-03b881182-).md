@@ -16,17 +16,21 @@ Idiomas: Inglês, espanhol.
 ***
 
 ### Experiência Profissional:
+* Estagiário / Huawei Brasil / Período do emprego: dez. de 2020 – o momento
 <br>
 
+* Estagiário/ Scania Latin America / Período do emprego: fev. de 2020 – dez. de 2020
+> Acompanhar projetos de incentivos do governo;
+> Acompanhar interfaces com diversas áreas da empresa;
+> Auxiliar o time no gerenciamento dos projetos;
+> Prestar suporte na implementação de novas ideias para modernização dos processos existentes.
 
 ***
 
 ### Experiência Acadêmica:
-<br>
 Iniciação científica voltada ao desenvolvimento de sensores de movimento, e análise geral de princípio de funcionamento de sensores gerais, como de temperatura, luz e toque.
-<br>
-* Iniciação Científica 2018 - Tecido Touch
-* Iniciação Científica 2018 - Desenvolvimento de Módulo de Braço Robótico Baseado no Robô DaVinci
+* Iniciação Científica 2018 - Tecido Touch;
+* Iniciação Científica 2018 - Desenvolvimento de Módulo de Braço Robótico Baseado no Robô DaVinci.
 
 ***
 
