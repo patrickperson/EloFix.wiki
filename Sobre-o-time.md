@@ -13,6 +13,7 @@ Formação: Engenharia Elétrica, ênfase em Computação (2021) / FEI, São Ber
 
 ## [Jonathan Fellipe Francisco Batista](https://github.com/patrickperson/EloFix/wiki/Jonathan-Fellipe-Francisco-Batista)
 <img src="https://github.com/patrickperson/EloFix/blob/a61c5ea2d47e357d6ec1f37ec36dfaa3b16fc2dc/Jonathan.PNG" width="400">
+
 21 anos/ Estagiário / Siemens Energy do Brasil Ltda – São Paulo, SP. 
 Formação: Engenharia Elétrica, ênfase em Computação (2021)/ FEI, São Bernardo do Campo, SP, Brasil.
 
