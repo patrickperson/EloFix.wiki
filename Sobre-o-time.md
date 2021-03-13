@@ -5,7 +5,7 @@
 ## [Beatriz Barsocchi Testa](https://github.com/patrickperson/EloFix/wiki/Beatriz-Barsocchi-Testa)
 
 ![](https://github.com/patrickperson/EloFix/blob/958a3ab7cdd2b5a45ccbe2342c581d7fc3a985c0/Beatriz.PNG)
-
+<img src="https://github.com/patrickperson/EloFix/blob/958a3ab7cdd2b5a45ccbe2342c581d7fc3a985c0/Beatriz.PNG" width="48">
 
 21 anos / Estagiária / SCANIA Latin América- São Bernardo do Campo/SP
 Formação: Engenharia Elétrica, ênfase em Computação (2021) / FEI, São Bernardo do Campo, SP, Brasil.
