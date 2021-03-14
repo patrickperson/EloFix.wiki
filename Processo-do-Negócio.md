@@ -1,3 +1,13 @@
+## Envio do Pedido de Manutenção
+
+***
+
+## Recebimento do Pedido de Manutenção
+
+
+***
+
+
 ## Pagamento
 
 Empresa Contratante realiza o pagamento à Empresa Contratada em duas etapas (Antes e Após a prestação do serviço)
