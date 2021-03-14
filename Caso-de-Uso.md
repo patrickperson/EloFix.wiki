@@ -1,1 +1,1 @@
-https://github.com/patrickperson/EloFix/blob/main/Diagrama%20de%20Uso.PNG
+<img src="https://github.com/patrickperson/EloFix/blob/main/Diagrama%20de%20Uso.PNG" width="1000">
