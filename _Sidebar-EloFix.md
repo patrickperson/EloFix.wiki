@@ -22,9 +22,10 @@ Especificações
 
 Protótipos
 
-* Protótipo de Tela | UC001
-* Protótipo de Tela | UC002
-* Protótipo de Tela | UC003
+* Protótipo de Tela | Home
+* Protótipo de Tela | Login&Cadastro
+* Protótipo de Tela | Solicitar Manutenção
+* Protótipo de Tela | Pagamento
 <br>
 
 Diagramas de Sequência
