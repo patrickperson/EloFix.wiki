@@ -1,7 +1,7 @@
 Abaixo estão as categorias do nosso Processo de Negócio.
 <br>
 
-# **Segue abaixo a legenda utilizada para análise:**
+### **Segue abaixo a legenda utilizada para análise:**
 * Os itens pintados de verde referem-se aqueles que tem interação direta com o Software, mesmo que realizadas por outras partes.
 * Os itens pintados de amarelo correspondem às ações realizadas inteiramente pela Empresa Contratante.
 * Os itens pintados de azul correspondem às ações realizadas inteiramente pela Empresa Contratada.
