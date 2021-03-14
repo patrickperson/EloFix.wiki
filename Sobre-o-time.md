@@ -1,5 +1,6 @@
 # Quem nós somos?
 ### Somos pessoas inspiradas em fazer a diferença, sendo líderes no mercado de soluções em plataformas digitais.
+Clique em nossos nomes para conhecer um pouco mais sobre nós!
 <br>
 
 ## [Beatriz Barsocchi Testa](https://github.com/patrickperson/EloFix/wiki/Beatriz-Barsocchi-Testa)
