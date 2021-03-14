@@ -5,7 +5,7 @@ Abaixo estão as categorias do nosso Processo de Negócio.
 * Os itens pintados de verde referem-se aqueles que tem interação direta com o Software, mesmo que realizadas por outras partes;
 * Os itens pintados de amarelo correspondem às ações realizadas inteiramente pela Empresa Contratante;
 * Os itens pintados de azul correspondem às ações realizadas inteiramente pela Empresa Contratada;
-* Os itens pintados de rosa correspondem às ações realizadas inteiramente pela Empresa Contratada;
+* Os itens pintados de rosa correspondem às ações realizadas inteiramente pela Empresa Contratante e Empresa Contratada;
 * Os itens pintados de laranja correspondem às ações realizadas inteiramente pelo Banco Credenciado.
 
 
