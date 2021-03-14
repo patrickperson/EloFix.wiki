@@ -5,7 +5,7 @@ Abaixo estão as categorias do nosso Processo de Negócio.
 * Os itens pintados de verde referem-se aqueles que tem interação direta com o Software, mesmo que realizadas por outras partes;
 * Os itens pintados de amarelo correspondem às ações realizadas inteiramente pela Empresa Contratante;
 * Os itens pintados de azul correspondem às ações realizadas inteiramente pela Empresa Contratada;
-* Os itens pintados de roxo claro correspondem às ações realizadas inteiramente pela Empresa Contratada;
+* Os itens pintados de rosa correspondem às ações realizadas inteiramente pela Empresa Contratada;
 * Os itens pintados de laranja correspondem às ações realizadas inteiramente pelo Banco Credenciado.
 
 
@@ -21,7 +21,7 @@ Empresa Contratante, através da plataforma EloFix, realiza o pedido do serviço
 
 ## Cadastro
 Empresa Contratante e Empresa Contratada realizam seus cadastros na plataforma.
-<img src="https://github.com/patrickperson/EloFix" width="1000">
+<img src="https://github.com/patrickperson/EloFix/blob/main/Cadastro_Pn.PNG" width="1000">
 
 ***
 
