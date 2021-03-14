@@ -13,4 +13,4 @@ Empresa Contratada, através da plataforma Elofiz, recebe e trata o pedido de ma
 
 Empresa Contratante realiza o pagamento à Empresa Contratada em duas etapas (Antes e Após a prestação do serviço)
 
-<img src="https://github.com/patrickperson/EloFix/blob/main/Pagamento.PNG" width="1000">
+<img src="https://github.com/patrickperson/EloFix/blob/main/PN_Pagamento.PNG" width="1000">
