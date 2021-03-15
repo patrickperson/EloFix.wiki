@@ -13,6 +13,7 @@ Abaixo estão as categorias do nosso Processo de Negócio.
 
 ## Cadastro
 Empresa Contratante e Empresa Contratada realizam seus cadastros na plataforma.
+
 <img src="https://github.com/patrickperson/EloFix/blob/main/Cadastro_Pn.PNG" width="1000">
 
 ***
