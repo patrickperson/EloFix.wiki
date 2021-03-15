@@ -11,17 +11,18 @@ Abaixo estão as categorias do nosso Processo de Negócio.
 
 ***
 
+## Cadastro
+Empresa Contratante e Empresa Contratada realizam seus cadastros na plataforma.
+<img src="https://github.com/patrickperson/EloFix/blob/main/Cadastro_Pn.PNG" width="1000">
+
+***
+
 
 ## Solicitação de Manutenção
 Empresa Contratante, através da plataforma EloFix, realiza o pedido do serviço, enquanto Empresa contratada recebe e trata o pedido de manutenção.
 
 <img src="https://github.com/patrickperson/EloFix/blob/main/Solicitacao_Pn.PNG" width="1000">
 
-***
-
-## Cadastro
-Empresa Contratante e Empresa Contratada realizam seus cadastros na plataforma.
-<img src="https://github.com/patrickperson/EloFix/blob/main/Cadastro_Pn.PNG" width="1000">
 
 ***
 
