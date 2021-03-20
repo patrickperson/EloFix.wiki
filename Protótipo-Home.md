@@ -12,4 +12,4 @@
 
 ## Tela "Menu" após Login
 
-<img src="https://github.com/patrickperson/EloFix/blob/main/HomeLogin.PNG" width="1000">
+<img src="https://github.com/patrickperson/EloFix/blob/main/Menu.PNG" width="1000">
