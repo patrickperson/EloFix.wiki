@@ -21,7 +21,7 @@ Protótipos
 
 * [Protótipo de Tela | Home & Menu](https://github.com/patrickperson/EloFix/wiki/Protótipo-Home)
 * [Protótipo de Tela | Login](https://github.com/patrickperson/EloFix/wiki/Protótipo-Login-&-Cadastro)
-* [Protótipo de Tela | Cadastro]()
+* [Protótipo de Tela | Cadastro](https://github.com/patrickperson/EloFix/wiki/Protótipo-Cadastro)
 * [Protótipo de Tela | Solicitar Manutenção](https://github.com/patrickperson/EloFix/wiki/Solicitar-Manutenção-&-Consultar-Novos-Pedidos)
 * Protótipo de Tela | Pagamento
 <br>
