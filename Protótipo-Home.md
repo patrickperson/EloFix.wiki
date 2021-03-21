@@ -4,7 +4,7 @@
 
 ***
 
-# Tela "Sobre Nós"
+## Tela "Sobre Nós"
 
 <img src="https://github.com/patrickperson/EloFix/blob/main/Home2.png" width="800">
 
