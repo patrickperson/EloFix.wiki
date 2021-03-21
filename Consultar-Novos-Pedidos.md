@@ -1,6 +1,6 @@
 ## Localização no Menu
 
-<img src="https://github.com/patrickperson/EloFix/blob/main/ConsultPed1.png" width="1000">
+<img src="https://github.com/patrickperson/EloFix/blob/main/ConsultPed1.png" width="800">
 
 ## Nenhum Pedido Encontrado
 
