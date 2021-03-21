@@ -28,9 +28,13 @@ Os termos de uso da Elofix foram criados com o fim de evitar problemas judiciais
 ## Possíveis Respostas do Sistema
 
 As quatro telas a seguir são referentes às possibilidades de resposta do sistema durante a efetuação de cadastro.
+
 1- Registro preliminar realizado com sucesso. Nesta etapa, nosso software consulta os bancos de dados dos órgãos de restrição ao crédito (SPC e Serasa) para verificar se a empresa em questão possui pendência fiscal ou judicial;
+
 2- Negação de registro por pendência fiscal ou judicial: Os dados cadastrais foram inseridos corretamente, porém a empresa não é habilitada a utilizar o site;
+
 3- Informações preenchidas incorretamente: caso algum campo não tenha sido preenchido, ou não cumpriu com os requisitods de caracteres impostos nas celulas de inserção de informação;
+
 4- Empresa já existe: O registro não pode ser efetuado pois a empresa já existe.
 
 <img src="https://github.com/patrickperson/EloFix/blob/main/Cadastro5.1.png" width="800">
