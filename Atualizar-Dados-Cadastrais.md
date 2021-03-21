@@ -2,11 +2,11 @@
 
 <img src="https://github.com/patrickperson/EloFix/blob/main/AtualDados1.png" width="800">
 
-## Lista de Pedidos
+## Revisão das Informações Básicas
 
 <img src="https://github.com/patrickperson/EloFix/blob/main/AtualDados2.png" width="800">
 
-## Atualização do Pedido
+## Revisão de Dados de Atuação e Senha
 
 <img src="https://github.com/patrickperson/EloFix/blob/main/AtualDados3.png" width="800">
 
