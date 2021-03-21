@@ -19,19 +19,19 @@
 <img src="https://github.com/patrickperson/EloFix/blob/main/AcompSol5.png" width="800">
 
 ## Pagamento
-## _Primeiro Pagamento_
+### _Primeiro Pagamento_
 
 <img src="https://github.com/patrickperson/EloFix/blob/main/AcompSol6.png" width="800">
 
 <br>
 
-## _Segundo Pagamento_
+### _Segundo Pagamento_
 
 <img src="https://github.com/patrickperson/EloFix/blob/main/AcompSol7.png" width="800">
 
 <br>
 
-## _Telas de Resposta_
+### _Telas de Resposta_
 
 <img src="https://github.com/patrickperson/EloFix/blob/main/AcompSol8.png" width="800">
 
