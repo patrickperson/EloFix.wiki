@@ -24,7 +24,9 @@ Protótipos de Tela
 * [Cadastro](https://github.com/patrickperson/EloFix/wiki/Protótipo-Cadastro)
 * [Solicitar Manutenção](https://github.com/patrickperson/EloFix/wiki/Solicitar-Manutenção)
 * [Consultar Novos Pedidos](https://github.com/patrickperson/EloFix/wiki/Consultar-Novos-Pedidos)
-* [Pagamento](https://github.com/patrickperson/EloFix/wiki/Pagamento)
+* [Acompanhe sua Solicitação](https://github.com/patrickperson/EloFix/wiki/Acompanhar-sua-Solicitação)
+* [Atualizar Pedidos em Andamento]()
+* [Alterar Dados Cadastrais]()
 <br>
 
 Diagramas de Sequência
