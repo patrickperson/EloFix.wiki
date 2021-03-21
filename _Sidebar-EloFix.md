@@ -17,14 +17,14 @@ Especificações
 * Especificação
 <br>
 
-Protótipos
+Protótipos de Tela
 
-* [Protótipo de Tela | Home & Menu](https://github.com/patrickperson/EloFix/wiki/Protótipo-Home)
-* [Protótipo de Tela | Login](https://github.com/patrickperson/EloFix/wiki/Protótipo-Login)
-* [Protótipo de Tela | Cadastro](https://github.com/patrickperson/EloFix/wiki/Protótipo-Cadastro)
-* [Protótipo de Tela | Solicitar Manutenção](https://github.com/patrickperson/EloFix/wiki/Solicitar-Manutenção)
-* [Protótipo de Tela | Consultar Novos Pedidos](https://github.com/patrickperson/EloFix/wiki/Consultar-Novos-Pedidos)
-* [Protótipo de Tela | Pagamento](https://github.com/patrickperson/EloFix/wiki/Pagamento)
+* [Home & Menu](https://github.com/patrickperson/EloFix/wiki/Protótipo-Home)
+* [Login](https://github.com/patrickperson/EloFix/wiki/Protótipo-Login)
+* [Cadastro](https://github.com/patrickperson/EloFix/wiki/Protótipo-Cadastro)
+* [Solicitar Manutenção](https://github.com/patrickperson/EloFix/wiki/Solicitar-Manutenção)
+* [Consultar Novos Pedidos](https://github.com/patrickperson/EloFix/wiki/Consultar-Novos-Pedidos)
+* [Pagamento](https://github.com/patrickperson/EloFix/wiki/Pagamento)
 <br>
 
 Diagramas de Sequência
