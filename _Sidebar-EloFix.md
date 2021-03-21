@@ -25,7 +25,7 @@ Protótipos de Tela
 * [Solicitar Manutenção](https://github.com/patrickperson/EloFix/wiki/Solicitar-Manutenção)
 * [Consultar Novos Pedidos](https://github.com/patrickperson/EloFix/wiki/Consultar-Novos-Pedidos)
 * [Acompanhe sua Solicitação](https://github.com/patrickperson/EloFix/wiki/Acompanhe-sua-Solicitação)
-* [Atualizar Pedidos em Andamento]()
+* [Atualizar Pedidos em Andamento](https://github.com/patrickperson/EloFix/wiki/Atualizar-Pedidos-em-Andamento)
 * [Alterar Dados Cadastrais]()
 <br>
 
