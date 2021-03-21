@@ -2,7 +2,7 @@
 
 <img src="https://github.com/patrickperson/EloFix/blob/main/AtualPed1.png" width="800">
 
-## Inserir Informações
+## Lista de Pedidos
 
 <img src="https://github.com/patrickperson/EloFix/blob/main/AtualPed2.png" width="800">
 
