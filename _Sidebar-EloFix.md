@@ -20,7 +20,7 @@ Especificações
 Protótipos
 
 * [Protótipo de Tela | Home & Menu](https://github.com/patrickperson/EloFix/wiki/Protótipo-Home)
-* Protótipo de Tela | Login & Cadastro
+* [Protótipo de Tela | Login & Cadastro](https://github.com/patrickperson/EloFix/wiki/Protótipo-Login-&-Cadastro)
 * Protótipo de Tela | Solicitar Manutenção
 * Protótipo de Tela | Pagamento
 <br>
