@@ -20,6 +20,6 @@ Para que se confirme o envio, algumas informações preenchidas na página anter
 
 ## Telas de Resposta
 
-A tela à esquerda representa o sucesso do envio, com um link direto à página de acompanhamento da solicitação. Já a tela a direita exibe a situação de erro, no qual alguma informação incoerente foi identificada pelo sistema.
+A primeira tela representa o sucesso do envio, com um link direto à página de acompanhamento da solicitação. Já a segunda tela exibe a situação de erro, no qual alguma informação incoerente foi identificada pelo sistema.
 
 <img src="https://github.com/patrickperson/EloFix/blob/main/SolManut4.1.png" width="800">
