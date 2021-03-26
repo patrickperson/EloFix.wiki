@@ -14,7 +14,9 @@ Diagramas
 
 Especificações
 
-* Especificação
+* Especificação Cadastro
+* Especificação Solicitação de Manutenção
+* Especificação Pagamento
 <br>
 
 Protótipos de Tela
