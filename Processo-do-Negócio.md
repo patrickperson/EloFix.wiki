@@ -32,4 +32,4 @@ Empresa Contratante, através da plataforma EloFix, realiza o pedido do serviço
 
 Empresa Contratante realiza o pagamento à Empresa Contratada em duas etapas (Antes e Após a prestação do serviço)
 
-<img src="https://github.com/patrickperson/EloFix/blob/main/Pagamento_Pn_v2.PNG" width="1000">
+<img src="https://github.com/patrickperson/EloFix/blob/main/Pagamento_Pn_v3.PNG" width="1000">
