@@ -7,10 +7,10 @@ Especificação de Aceite ou Recusa de Solicitação de Manutenção
 
 ***
 
-### Casos de Realização do Pagamento - Visão do cliente
+### Aceite ou Recusa de Solicitação - Visão do cliente
 
 
-|   | Realizar Pagamento |
+|   | Aceite ou Recusa de Solicitação |
 | -------- | ------- | 
 | Identificador | CM002 |
 | Atores | Principal:  <br> Secundário:  |
@@ -29,3 +29,4 @@ Especificação de Aceite ou Recusa de Solicitação de Manutenção
 
 | Ações do Ator | Ações do Sistema |
 | -------- | ------- | 
+| | |
