@@ -14,9 +14,9 @@ Diagramas
 
 Especificações
 
-* Especificação Cadastro
-* Especificação Solicitação de Manutenção
-* Especificação Pagamento
+* Especificação | CM001 Cadastro
+* Especificação | CM002 Solicitação de Manutenção
+* [Especificação | CM003 Pagamento](https://github.com/patrickperson/EloFix/wiki/Especificação-Pagamento)
 <br>
 
 Protótipos de Tela
