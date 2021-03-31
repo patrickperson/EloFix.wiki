@@ -1,6 +1,6 @@
 Especificação de Criação de Solicitação
 
-<img src="https://github.com/patrickperson/EloFix/blob/main/Solicitação_Metade_2.PNG" width="1000">
+<img src="https://github.com/patrickperson/EloFix/blob/main/Solicitação_Metade.PNG" width="1000">
 
 <br>
 <br>
