@@ -30,6 +30,6 @@ Especificação do Processo de Pagamento
 | Ações do Ator | Ações do Sistema |
 | -------- | ------- | 
 | 1. Empresa Contratante realiza a seleção da Empresa Candidata; | 2. Exibe opção de pagamento de 50% do serviço em boleto, gerado através do banco credenciado; |
-| 3. Empresa Contratante realiza pagamento de 50%; <br> 4. Banco Credenciado processa o pagamento | 5. Envio de notificação à Empresa Contratada sobre realização do pagamento; <br> 6. Disponibilização da 1° Nota Fiscal |
-| 7. Início do Serviço; <br> 8. Término do Serviço | 9. Exibe notificação de pagamento dos 50% restantes do serviço em boleto, gerado através do banco credenciado; |
-| 10. Empresa Contratante realiza pagamento dos 50% restantes; <br> 11. Banco Credenciado processa o pagamento | 12. Envio de notificação à Empresa Contratada sobre realização do pagamento; <br> 13. Disponibilização da 2° Nota Fiscal |
+| 3. Empresa Contratante realiza pagamento de 50%; <br> 4. Banco Credenciado processa o pagamento; | 5. Envio de notificação à Empresa Contratada sobre realização do pagamento; <br> 6. Disponibilização da 1° Nota Fiscal; |
+| 7. Empresa Contratada inicia o Serviço; <br> 8. Empresa Contratada termina o Serviço; | 9. Exibe notificação de pagamento dos 50% restantes do serviço em boleto, gerado através do banco credenciado; |
+| 10. Empresa Contratante realiza pagamento dos 50% restantes; <br> 11. Banco Credenciado processa o pagamento; | 12. Envio de notificação à Empresa Contratada sobre realização do pagamento; <br> 13. Disponibilização da 2° Nota Fiscal. |
