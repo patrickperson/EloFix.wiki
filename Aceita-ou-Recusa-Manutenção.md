@@ -1,6 +1,6 @@
 Especificação de Aceite ou Recusa de Solicitação de Manutenção
 
-<img src="https://github.com/patrickperson/EloFix/blob/main/Solicitação_Metade_2.PNG" width="1000">
+<img src="https://github.com/patrickperson/EloFix/blob/main/Solicitação_Metade_2.2.PNG" width="1000">
 
 <br>
 <br>
