@@ -7,7 +7,7 @@ Especificação de Criação de Solicitação
 
 ***
 
-### Criação de Solicitação - Visão do cliente
+### Criação de Solicitação - Visão da Empresa Contratante
 
 
 |   | Criação de Solicitação |
@@ -30,4 +30,16 @@ Especificação de Criação de Solicitação
 | Ações do Ator | Ações do Sistema |
 | -------- | ------- | 
 | 1. Empresa Contratante preenche os dados cadastrais para solicitação de manutenção; | 2. Verifica a consistência dos dados preenchidos; |
-| 3. Empresa Contratante confirma os dados solicitados e aceita os termos de uso do aplicativo; | 4. Exibe confirmação da solicitação de manutenção; <br> 5. Realiza filtro de preferências para empresa contratadas e envia notificação de aceite para as candidatas em potencial; |
+| 3. Empresa Contratante confirma os dados solicitados, formalizando o envio; | 4. Exibe tela de confirmação da solicitação de manutenção; <br> 5. Realiza filtro de preferências para empresa contratadas e envia notificação de aceite para as candidatas em potencial; |
+
+### Fluxo Alternativo - Visão da Empresa Contratante: Passo 2 - Verifica a consistência dos dados preenchidos
+
+| Ações do Ator | Ações do Sistema |
+| -------- | ------- | 
+| 5. Empresa Contratante refaz o preenchimento corrigindo os campos apresentados; | 4. Notifica a Empresa Contratante inconsistência nos dados preenchidos; |
+
+### Fluxo Alternativo - Visão da Empresa Contratante: Passo 3 - Empresa Contratante confirma os dados solicitados, formalizando o envio
+
+| Ações do Ator | Ações do Sistema |
+| -------- | ------- | 
+| 4. Empresa Contratante verifica erro e refaz o preenchimento corrigindo os campos com erros; | 5. Atualiza tela de confirmação de envio com os campos que foram modificados; |
