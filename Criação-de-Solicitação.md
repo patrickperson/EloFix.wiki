@@ -36,7 +36,7 @@ Especificação de Criação de Solicitação
 
 | Ações do Ator | Ações do Sistema |
 | -------- | ------- | 
-| 5. Empresa Contratante refaz o preenchimento corrigindo os campos apresentados; | 4. Notifica a Empresa Contratante inconsistência nos dados preenchidos; |
+| 4. Empresa Contratante refaz o preenchimento corrigindo os campos apresentados; | 3. Notifica a Empresa Contratante inconsistência nos dados preenchidos; |
 
 ### Fluxo Alternativo - Visão da Empresa Contratante: Passo 3 - Empresa Contratante confirma os dados solicitados, formalizando o envio
 
