@@ -29,17 +29,17 @@ Especificação de Criação de Solicitação
 
 | Ações do Ator | Ações do Sistema |
 | -------- | ------- | 
-| 1. Empresa Contratante preenche os dados cadastrais para solicitação de manutenção; | 2. Verifica a consistência dos dados preenchidos; |
-| 3. Empresa Contratante confirma os dados solicitados, formalizando o envio; | 4. Exibe tela de confirmação da solicitação de manutenção; <br> 5. Realiza filtro de preferências para empresa contratadas e envia notificação de aceite para as candidatas em potencial; |
+| 1. Empresa Contratante preenche os dados cadastrais para solicitação de manutenção; | 3. Verifica a consistência dos dados preenchidos; |
+| 2. Empresa Contratante confirma os preenchidos, formalizando o envio; | 4. Exibe tela de confirmação da solicitação de manutenção; <br> 5. Realiza filtro de preferências para empresa contratadas e envia notificação de aceite para as candidatas em potencial; |
 
-### Fluxo Alternativo - Visão da Empresa Contratante: Passo 2 - Verifica a consistência dos dados preenchidos
-
-| Ações do Ator | Ações do Sistema |
-| -------- | ------- | 
-| 4. Empresa Contratante refaz o preenchimento corrigindo os campos apresentados; | 3. Notifica a Empresa Contratante inconsistência nos dados preenchidos; |
-
-### Fluxo Alternativo - Visão da Empresa Contratante: Passo 3 - Empresa Contratante confirma os dados solicitados, formalizando o envio
+### Fluxo Alternativo - Visão da Empresa Contratante: Passo 3 - Verifica a consistência dos dados preenchidos
 
 | Ações do Ator | Ações do Sistema |
 | -------- | ------- | 
-| 4. Empresa Contratante verifica erro e refaz o preenchimento corrigindo os campos com erros; | 5. Atualiza tela de confirmação de envio com os campos que foram modificados; |
+| 4. Empresa Contratante refaz o preenchimento corrigindo os campos apresentados; | 3. Notifica a Empresa Contratante inconsistência nos dados preenchidos, solicitando manutenção; |
+
+### Fluxo Alternativo - Visão da Empresa Contratante: Passo 2 - Empresa Contratante confirma os dados solicitados, formalizando o envio
+
+| Ações do Ator | Ações do Sistema |
+| -------- | ------- | 
+| 3. Empresa Contratante verifica erro e refaz o preenchimento corrigindo os campos com erros; | 4. Atualiza tela de confirmação de envio com os campos que foram modificados; |
