@@ -30,11 +30,11 @@ Especificação de Criação de Solicitação
 | Ações do Ator | Ações do Sistema |
 | -------- | ------- | 
 | 1. Empresa Contratante preenche os dados cadastrais para solicitação de manutenção; | 3. Verifica a consistência dos dados preenchidos; |
-| 2. Empresa Contratante confirma os preenchidos, formalizando o envio; | 4. Confirma o envio da solicitação de manutenção; <br> 5. Realiza filtro de preferências para empresa contratadas e envia notificação de aceite para as candidatas em potencial; |
+| 2. Empresa Contratante confirma os dados preenchidos, formalizando o envio; | 4. Confirma o envio da solicitação de manutenção; <br> 5. Realiza filtro de preferências para empresa candidatas e envia notificação de aceite para as candidatas em potencial; |
 
 ### Fluxo Alternativo - Visão da Empresa Contratante: Passo 3 - Verifica a consistência dos dados preenchidos
 
 | Ações do Ator | Ações do Sistema |
 | -------- | ------- | 
-| 5. Empresa Contratante refaz o preenchimento corrigindo os campos apresentados; | 4. Notifica a Empresa Contratante inconsistência nos dados preenchidos, solicitando correção; | 6. Empresa Contratante confirma os preenchidos, formalizando o envio; | 7. Confirma o envio da solicitação de manutenção; <br> 8. Realiza filtro de preferências para empresa contratadas e envia notificação de aceite para as candidatas em potencial; |
+| 5. Empresa Contratante refaz o preenchimento corrigindo os campos apresentados; | 4. Notifica a Empresa Contratante inconsistência nos dados preenchidos, solicitando correção; | 6. Empresa Contratante confirma os dados preenchidos, formalizando o envio; | 7. Confirma o envio da solicitação de manutenção; <br> 5. Realiza filtro de preferências para empresa candidatas e envia notificação de aceite para as candidatas em potencial; |
 
