@@ -9,7 +9,7 @@ ELOFIX SOLUÇÕES DE MANUTENCAO MATERIAIS ELETRONICOS LTDA
 
 Diagramas
 * [Casos de Uso](https://github.com/patrickperson/EloFix/wiki/Caso-de-Uso)
-* Diagrama de Classes
+* [Diagrama de Classes]()
 <br>
 
 Especificações
