@@ -1,4 +1,9 @@
-Especificação do Processo de Pagamento
+Beatriz Barsocchi Testa
+<br>
+RA: 11.117.105-5
+
+## Especificação do Processo de Pagamento
+
 
 <img src="https://github.com/patrickperson/EloFix/blob/main/Pagamento_Pn_v3.PNG" width="1000">
 
