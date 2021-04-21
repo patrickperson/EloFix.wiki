@@ -1,4 +1,8 @@
-### Pagamento
+# Pagamento
+
+Beatriz Barsocchi Testa
+<br>
+RA: 11.117.105-5
 
 ## Diagrama de Sequência Inicial
 
@@ -9,7 +13,7 @@ Passo a passo:
 3. Empresa Contratante realiza pagamento;
 4. Sistema disponibiliza Nota Fiscal.
 
-<img src="https://github.com/patrickperson/EloFix/blob/main/DS_Pagam_Simples.PNG" width="700">
+<img src="https://github.com/patrickperson/EloFix/blob/main/DS_Pagam_Simples2.PNG" width="700">
 
 
 ***
