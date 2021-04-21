@@ -1,4 +1,9 @@
-Especificação de Aceite ou Recusa de Solicitação de Manutenção
+Patrick de Sousa Pessoa
+<br>
+RA: 11.117.406-6
+
+
+## Especificação de Aceite ou Recusa de Solicitação de Manutenção
 
 <img src="https://github.com/patrickperson/EloFix/blob/main/Solicitação_Metade_2.2.PNG" width="1000">
 
