@@ -1,4 +1,8 @@
-Especificação de Criação de Solicitação
+Jonathan Fellipe Francisco Batista
+<br>
+RA: 11.117.876-0
+
+## Especificação de Criação de Solicitação
 
 <img src="https://github.com/patrickperson/EloFix/blob/main/Solicitação_Metade.PNG" width="1000">
 
