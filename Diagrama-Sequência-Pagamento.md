@@ -19,3 +19,5 @@ Passo a passo:
 ***
 
 ## Diagrama de Sequência Completo - Fluxo Principal
+
+<img src="https://github.com/patrickperson/EloFix/blob/main/DS_Pagam_Full.PNG" width="1000">
