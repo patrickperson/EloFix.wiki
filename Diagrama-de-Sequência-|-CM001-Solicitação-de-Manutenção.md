@@ -8,11 +8,10 @@ RA: 11.117.876-0
 
 Passo a passo:
 
-1. Empresa Contratante preenche os dados de solicitação.
-2. Empresa Contratante confirma os dados preenchidos.
-3. Sistema verifica a consistência dos dados preenchidos.
-4. Caso esteja tudo certo, a empresa contratante confirma o envio da solicitação.
-5. Sistema realiza filtro de preferências para empresa candidatas e envia notificação de aceite para candidatas em potencial.
+1. Empresa Contratante preenche e confirma os dados de solicitação.
+2. Sistema verifica a consistência dos dados preenchidos.
+3. Caso esteja tudo certo, a empresa contratante confirma o envio da solicitação.
+4. Sistema realiza filtro de preferências para empresa candidatas e envia notificação de aceite para candidatas em potencial.
 
 <img src="" width="700">
 
