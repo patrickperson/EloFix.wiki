@@ -24,3 +24,5 @@ Passo a passo:
 ## Diagrama de Sequência Completo - Fluxo Principal
 
 <img src="" width="1000">
+
+![](https://github.com/patrickperson/EloFix/blob/main/DiagramaSequenciaCompleto.JPG)
