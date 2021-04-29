@@ -17,7 +17,6 @@ Passo a passo:
 
 <img src="" width="700">
 
-
 ***
 
 ## Diagrama de Sequência Completo - Fluxo Principal
