@@ -17,6 +17,8 @@ Passo a passo:
 
 <img src="" width="700">
 
+![](https://github.com/patrickperson/EloFix/blob/main/DiagramadeSequenciaInicial.JPG)
+
 ***
 
 ## Diagrama de Sequência Completo - Fluxo Principal
