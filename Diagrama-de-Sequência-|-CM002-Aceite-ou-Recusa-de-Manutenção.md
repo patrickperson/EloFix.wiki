@@ -8,10 +8,10 @@ RA: 11.117.406-6
 
 Passo a passo:
 
-1. 
-2. 
-3. 
-4. 
+1. Empresa Contratante acessa Empresas Candidata;
+2. Sistema retorna lista de possíveis Empresas Candidatas;
+3. Empresa Contratante seleciona Empresa Candidata;
+4. Sistema exibe decisão.
 
 <img src="https://github.com/patrickperson/EloFix/blob/main/DS_Pagam_Simples_P.png" width="700">
 
