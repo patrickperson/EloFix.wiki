@@ -13,11 +13,11 @@ Passo a passo:
 3. 
 4. 
 
-<img src="" width="700">
+<img src="https://github.com/patrickperson/EloFix/blob/main/DS_Pagam_Simples_P.png" width="700">
 
 
 ***
 
 ## Diagrama de Sequência Completo - Fluxo Principal
 
-<img src="" width="1000">
+<img src="https://github.com/patrickperson/EloFix/blob/main/DS_Pagam_Full_P.PNG" width="1000">
