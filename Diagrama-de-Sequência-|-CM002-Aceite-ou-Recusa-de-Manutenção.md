@@ -13,7 +13,7 @@ Passo a passo:
 3. Empresa Contratante seleciona Empresa Candidata;
 4. Sistema exibe decisão.
 
-<img src="https://github.com/patrickperson/EloFix/blob/main/DS_Pagam_Simples_P3.png" width="700">
+<img src="https://github.com/patrickperson/EloFix/blob/main/DS_Pagam_Simples_P3.png" width="500">
 
 
 ***
