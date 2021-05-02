@@ -20,11 +20,13 @@ A Classe Empresa é a classe-mãe abstrata dos atores do sistema (Empresa Contra
 ### _Empresa Contratada_
 
 Classe-filha de Empresa, portanto herda seus atributos.
+
 <br>
 
 ### _Empresa Contratante_
 
 Classe-filha de Empresa, portanto herda seus atributos.
+
 <br>
 
 ### _Filiais_
@@ -68,7 +70,31 @@ Após o aceite da proposta, essa Classe guarda as informações da Solicitação
 | Descrição da atividade | Informação de qual será a atividade de manutenção a ser realizada |
 | ID | Número de Identificação da Solicitação |
 | Empresa Contratada | Nome e dados da Empresa Contratada |
-
+<br>
 
 ### _Preferências_
+
+Composição da Classe Empresa, possuindo informações de Faixa de preço e Data limite de execução.
+
+| Atributos | Descrição |
+| -------- | ------- | 
+| Faixa de Preço | Valores limite de mínimo e máximo do preço desejado |
+| Data limite de execução | Data máxima desejada para o fim do serviço de manutenção |
+<br>
+
+### _Pagamento_
+
+A Classe Pagamento contém as informações necessárias para a realização do pagamento pela Empres Contratante.
+
+| Atributos | Descrição |
+| -------- | ------- | 
+| Valor | Valor do pagamento |
+| Dados do Destinatário | Dados do responsável da Empresa Contratante para realização do pagamento |
+<br>
+
+### Banco Credenciado
+
+
+
+
 
