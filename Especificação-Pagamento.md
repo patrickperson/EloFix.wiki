@@ -36,5 +36,5 @@ O pagamento é realizado em duas situações = 50% antes da realização do serv
 | -------- | ------- | 
 | 1. Empresa Contratante acessa lista de solicitações em andamento; | 2. Fornece lista de solicitações em andamento; |
 | 3. Empresa Contratante escolhe serviço específico; | 4. Retorna informações do serviço com pagamento pendente; |
-| 4. Empresa Contratante seleciona pendência de pagamento; | 5. Exibe tela de pagamento do serviço em boleto (50%), gerado através do banco credenciado; |
-| 6. Empresa Contratante realiza pagamento de 50%; <br> | 7. Envia solicitação de pagamento para banco credenciado; <br> 8. Envio de notificação à Empresa Contratada sobre realização do pagamento; <br> 9. Disponibilização Nota Fiscal; |
+| 5. Empresa Contratante seleciona pendência de pagamento; | 6. Exibe tela de pagamento do serviço em boleto (50%), gerado através do banco credenciado; |
+| 7. Empresa Contratante realiza pagamento de 50%; <br> | 8. Envia solicitação de pagamento para banco credenciado; <br> 9. Envio de notificação à Empresa Contratada sobre realização do pagamento; <br> 10. Disponibilização Nota Fiscal; |
