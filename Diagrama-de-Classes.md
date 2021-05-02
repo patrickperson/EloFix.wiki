@@ -1,1 +1,74 @@
 <img src="https://github.com/patrickperson/EloFix/blob/main/Diagrama%20de%20Classes.PNG" width="1000">
+
+
+***
+
+
+## Dicionário do Diagrama de Classes
+
+### Empresa
+
+A Classe Empresa é a classe-mãe abstrata dos atores do sistema (Empresa Contratada e Empresa Contratante)
+
+| Atributos | Descrição |
+| -------- | ------- | 
+| CNPJ | Cadastro Nacional da Pessoa Jurídica - Número de Identificação da Empresa |
+| Razão Social | Nome jurídico, o qual vai nos contratos e documentos oficiais do negócio |
+| Ramo de Atuação | Segmento do mercado no qual a empresa está inserida |
+
+
+### Empresa Contratada
+
+Classe-filha de Empresa, portanto herda seus atributos.
+
+
+### Empresa Contratante
+
+Classe-filha de Empresa, portanto herda seus atributos.
+
+
+### Filiais
+
+Agregação da Classe Empresa, possuindo adicionalmente o Endereço como objeto adicional.
+
+| Atributos | Descrição |
+| -------- | ------- | 
+| Endereço | Local onde a Empresa possui sua filial |
+
+
+### Atividade Manutenção
+
+A Classe Atividade Manutenção guarda a informação de Status do serviço de manutenção.
+
+| Atributos | Descrição |
+| -------- | ------- | 
+| Status | Mostra em qual etapa do processo de manutenção a Empresa Contratada se encontra |
+
+
+### Proposta
+
+A Classe Proposta guarda a informação de decisão da Empresa Contratante sobre a proposta feita pela Empresa Candidata (após contratada, se torna Empresa Contratada).
+
+| Atributos | Descrição |
+| -------- | ------- | 
+| Aceite ou Recusa de Manutenção | Informação de decisão sobre a proposta feita pela Empresa Candidata |
+| Descrição do problema | Descrição detalhada do problema a ser resolvido |
+| Valores propostos | Valores propostos pela Empresa Candidata sobre o serviço | 
+| Dados da Empresa Candidata | Dados cadastrais da Empresa Candidata em questão |
+
+
+### Solicitação de Manutenção
+
+Após o aceite da proposta, essa Classe guarda as informações da Solicitação de Manutenção.
+
+| Atributos | Descrição |
+| -------- | ------- | 
+| Localidade da Empresa | Local onde a empresa se encontra |
+| Data limite de execução do pedido | Data máxima para que a Empresa Contratada realize o serviço |
+| Descrição da atividade | Informação de qual será a atividade de manutenção a ser realizada |
+| ID | Número de Identificação da Solicitação |
+| Empresa Contratada | Nome e dados da Empresa Contratada |
+
+
+### Preferências
+
