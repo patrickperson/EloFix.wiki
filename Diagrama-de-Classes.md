@@ -15,17 +15,17 @@ A Classe Empresa é a classe-mãe abstrata dos atores do sistema (Empresa Contra
 | CNPJ | Cadastro Nacional da Pessoa Jurídica - Número de Identificação da Empresa |
 | Razão Social | Nome jurídico, o qual vai nos contratos e documentos oficiais do negócio |
 | Ramo de Atuação | Segmento do mercado no qual a empresa está inserida |
-
+<br>
 
 ### _Empresa Contratada_
 
 Classe-filha de Empresa, portanto herda seus atributos.
-
+<br>
 
 ### _Empresa Contratante_
 
 Classe-filha de Empresa, portanto herda seus atributos.
-
+<br>
 
 ### _Filiais_
 
@@ -34,7 +34,7 @@ Agregação da Classe Empresa, possuindo adicionalmente o Endereço como objeto 
 | Atributos | Descrição |
 | -------- | ------- | 
 | Endereço | Local onde a Empresa possui sua filial |
-
+<br>
 
 ### _Atividade Manutenção_
 
@@ -43,7 +43,7 @@ A Classe Atividade Manutenção guarda a informação de Status do serviço de m
 | Atributos | Descrição |
 | -------- | ------- | 
 | Status | Mostra em qual etapa do processo de manutenção a Empresa Contratada se encontra |
-
+<br>
 
 ### _Proposta_
 
@@ -55,7 +55,7 @@ A Classe Proposta guarda a informação de decisão da Empresa Contratante sobre
 | Descrição do problema | Descrição detalhada do problema a ser resolvido |
 | Valores propostos | Valores propostos pela Empresa Candidata sobre o serviço | 
 | Dados da Empresa Candidata | Dados cadastrais da Empresa Candidata em questão |
-
+<br>
 
 ### _Solicitação de Manutenção_
 
