@@ -13,7 +13,7 @@ Passo a passo:
 3. Empresa Contratante realiza pagamento;
 4. Sistema disponibiliza Nota Fiscal.
 
-<img src="https://github.com/patrickperson/EloFix/blob/main/DS_Pagam_Simples_v2.PNG" width="700">
+<img src="https://github.com/patrickperson/EloFix/blob/main/DS_Pagam_Simples_v2.PNG" width="500">
 
 
 ***
