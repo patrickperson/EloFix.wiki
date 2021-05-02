@@ -13,11 +13,11 @@ Passo a passo:
 3. Empresa Contratante realiza pagamento;
 4. Sistema disponibiliza Nota Fiscal.
 
-<img src="https://github.com/patrickperson/EloFix/blob/main/DS_Pagam_Simples_v2.PNG>
+<img src="https://github.com/patrickperson/EloFix/blob/main/DS_Pagam_Simples_v2.PNG" width="700">
 
 
 ***
 
 ## Diagrama de Sequência Completo - Fluxo Principal
 
-<img src="https://github.com/patrickperson/EloFix/blob/main/DS_Pagam_Full_v2.PNG" width="1000">
+<img src="https://github.com/patrickperson/EloFix/blob/main/DS_Pagam_Full_v3.PNG" width="1000">
