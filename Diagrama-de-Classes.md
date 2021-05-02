@@ -6,7 +6,7 @@
 
 ## Dicionário do Diagrama de Classes
 
-_### Empresa_
+### _Empresa_
 
 A Classe Empresa é a classe-mãe abstrata dos atores do sistema (Empresa Contratada e Empresa Contratante)
 
@@ -17,17 +17,17 @@ A Classe Empresa é a classe-mãe abstrata dos atores do sistema (Empresa Contra
 | Ramo de Atuação | Segmento do mercado no qual a empresa está inserida |
 
 
-_### Empresa Contratada_
+### _Empresa Contratada_
 
 Classe-filha de Empresa, portanto herda seus atributos.
 
 
-_### Empresa Contratante_
+### _Empresa Contratante_
 
 Classe-filha de Empresa, portanto herda seus atributos.
 
 
-### Filiais
+### _Filiais_
 
 Agregação da Classe Empresa, possuindo adicionalmente o Endereço como objeto adicional.
 
@@ -36,7 +36,7 @@ Agregação da Classe Empresa, possuindo adicionalmente o Endereço como objeto 
 | Endereço | Local onde a Empresa possui sua filial |
 
 
-### Atividade Manutenção
+### _Atividade Manutenção_
 
 A Classe Atividade Manutenção guarda a informação de Status do serviço de manutenção.
 
@@ -45,7 +45,7 @@ A Classe Atividade Manutenção guarda a informação de Status do serviço de m
 | Status | Mostra em qual etapa do processo de manutenção a Empresa Contratada se encontra |
 
 
-### Proposta
+### _Proposta_
 
 A Classe Proposta guarda a informação de decisão da Empresa Contratante sobre a proposta feita pela Empresa Candidata (após contratada, se torna Empresa Contratada).
 
@@ -57,7 +57,7 @@ A Classe Proposta guarda a informação de decisão da Empresa Contratante sobre
 | Dados da Empresa Candidata | Dados cadastrais da Empresa Candidata em questão |
 
 
-### Solicitação de Manutenção
+### _Solicitação de Manutenção_
 
 Após o aceite da proposta, essa Classe guarda as informações da Solicitação de Manutenção.
 
@@ -70,5 +70,5 @@ Após o aceite da proposta, essa Classe guarda as informações da Solicitação
 | Empresa Contratada | Nome e dados da Empresa Contratada |
 
 
-### Preferências
+### _Preferências_
 
