@@ -92,9 +92,21 @@ A Classe Pagamento contém as informações necessárias para a realização do 
 | Dados do Destinatário | Dados do responsável da Empresa Contratante para realização do pagamento |
 <br>
 
-### Banco Credenciado
+### _Banco Credenciado_
+
+A Classe Banco Credenciado é responsável por realizar o processamento do pagamento.
+
+| Atributos | Descrição |
+| -------- | ------- | 
+| Processamento do Pagamento | Processamento do pagamento realizado pela Empresa Contratante para a Empresa Contratada |
+<br>
 
 
+### _Nota Fiscal_
 
+A Classe Nota Fiscal contém as informações do pagamento realizado.
 
-
+| Atributos | Descrição |
+| -------- | ------- | 
+| Informações do Pagamento | Contém as informações do pagamento, como valor, dados do beneficiado, pagador |
+<br>
