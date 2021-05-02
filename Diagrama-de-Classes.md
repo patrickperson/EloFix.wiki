@@ -6,7 +6,7 @@
 
 ## Dicionário do Diagrama de Classes
 
-### Empresa
+_### Empresa_
 
 A Classe Empresa é a classe-mãe abstrata dos atores do sistema (Empresa Contratada e Empresa Contratante)
 
@@ -17,12 +17,12 @@ A Classe Empresa é a classe-mãe abstrata dos atores do sistema (Empresa Contra
 | Ramo de Atuação | Segmento do mercado no qual a empresa está inserida |
 
 
-### Empresa Contratada
+_### Empresa Contratada_
 
 Classe-filha de Empresa, portanto herda seus atributos.
 
 
-### Empresa Contratante
+_### Empresa Contratante_
 
 Classe-filha de Empresa, portanto herda seus atributos.
 
