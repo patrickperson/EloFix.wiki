@@ -21,7 +21,7 @@ RA: 11.117.015-5
 | Atores | Principal: Empresa Contratante <br> Secundário: Empresa Contratada |
 | Sumário  | Permite que a Empresa Contratante realize o pagamento para a Empresa Contratada |
 | Complexidade  | Baixa |
-| Pré-Condições | A Empresa Contratante deve ter selecionado uma das empresas candidatas para realização do serviço |
+| Pré-Condições | A Empresa Contratante deve estar logada no sistema Elofix <br> Empresa Contratante deve possuir pendência de pagamento |
 | Pós-Condições | Emissão da Nota Fiscal e notificação para a Empresa Contratada |
 | Ponto de Inclusão | Não há |
 | Ponto de Exclusão | Não há |
@@ -34,5 +34,7 @@ O pagamento é realizado em duas situações = 50% antes da realização do serv
 
 | Ações do Ator | Ações do Sistema |
 | -------- | ------- | 
-| 1. Empresa Contratante verifica pendência de pagamento; | 2. Exibe notificação de pagamento do serviço em boleto (50%), gerado através do banco credenciado; |
-| 3. Empresa Contratante realiza pagamento de 50%; <br> | 4. Envia solicitação de pagamento para banco credenciado; <br> 5. Envio de notificação à Empresa Contratada sobre realização do pagamento; <br> 6. Disponibilização Nota Fiscal; |
+| 1. Empresa Contratante acessa lista de solicitações em andamento; | 2. Fornece lista de solicitações em andamento; |
+| 3. Empresa Contratante escolhe serviço específico; | 4. Retorna informações do serviço com pagamento pendente; |
+| 4. Empresa Contratante seleciona pendência de pagamento; | 5. Exibe tela de pagamento do serviço em boleto (50%), gerado através do banco credenciado; |
+| 6. Empresa Contratante realiza pagamento de 50%; <br> | 7. Envia solicitação de pagamento para banco credenciado; <br> 5. Envio de notificação à Empresa Contratada sobre realização do pagamento; <br> 6. Disponibilização Nota Fiscal; |
