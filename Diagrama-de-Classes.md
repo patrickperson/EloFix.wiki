@@ -70,6 +70,7 @@ Após o aceite da proposta, essa Classe guarda as informações da Solicitação
 | Descrição da atividade | Informação de qual será a atividade de manutenção a ser realizada |
 | ID | Número de Identificação da Solicitação |
 | Empresa Contratada | Nome e dados da Empresa Contratada |
+| Lista de Empresas Candidatas | Histórico de Dados das Empresas Candidatas que participaram da seleção |
 <br>
 
 ### _Preferências_
