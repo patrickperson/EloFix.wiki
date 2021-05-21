@@ -56,7 +56,7 @@ A Classe Proposta guarda a informação de decisão da Empresa Contratante sobre
 | Aceite ou Recusa de Manutenção | Informação de decisão sobre a proposta feita pela Empresa Candidata |
 | Descrição do problema | Descrição detalhada do problema a ser resolvido |
 | Valores propostos | Valores propostos pela Empresa Candidata sobre o serviço | 
-| Dados da Empresa Candidata | Dados cadastrais da Empresa Candidata em questão |
+| Dados das Empresas Candidatas | Dados cadastrais das Empresas Candidatas em questão |
 <br>
 
 ### _Solicitação de Manutenção_
