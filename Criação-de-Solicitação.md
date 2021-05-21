@@ -37,5 +37,5 @@ RA: 11.117.876-0
 
 | Ações do Ator | Ações do Sistema |
 | -------- | ------- | 
-| 5. Empresa Contratante refaz o preenchimento, corrigindo os campos apresentados; | 4. O sistema notifica à Empresa Contratante sobre inconsistências nos dados preenchidos, solicitando correção; |
-| 6. Empresa Contratante confirma a ação de envio da solicitação de manutenção; | 7. O sistema informa a confirmação do envio de manutenção; <br> 8. Realiza filtro de preferências para empresa candidatas e envia notificação de aceite para candidatas em potencial; |
+| 5. Empresa Contratante refaz o preenchimento, corrigindo os campos apresentados; | 6. O sistema notifica à Empresa Contratante sobre inconsistências nos dados preenchidos, solicitando correção; |
+| 7. Empresa Contratante confirma a ação de envio da solicitação de manutenção; | 8. O sistema informa a confirmação do envio de manutenção; <br> 9. Realiza filtro de preferências para empresa candidatas e envia notificação de aceite para candidatas em potencial; |
