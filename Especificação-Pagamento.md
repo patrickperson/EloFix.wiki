@@ -56,4 +56,4 @@ O pagamento é realizado pela Empresa Contratante em duas situações: 50% antes
 | -------- | ------- | 
 | 1. Acessa a lista de solicitações em andamento, dentro da sessão "Acompanhe sua Solicitação"; | 2. Fornece lista de solicitações em andamento; |
 | 3. Escolhe o serviço de manutenção desejado; | 4. Retorna informações do serviço com pagamento pendente; |
-| 6. Avalia o serviço realizado como recusado; <br> 7. Aguarda nova realização do serviço; | 8. Atualiza status do serviço como pendente |
+| 6. Avalia o serviço realizado como recusado; <br> 7. Aguarda nova realização do serviço; | 8. Atualiza status do serviço como pendente. |
