@@ -39,14 +39,4 @@ Empresa Candidata registra no sistema de aceita ou recusa a Solicitação de Man
 | -------- | ------- | 
 | 1. Acessa lista de solicitações em andamento, na aba "Atualizar pedidos em andamento"; | 2. Sistema fornece lista de solicitações; |
 | 3. Escolhe o serviço de manutenção desejado para tomada da decisão; | 4. Retorna informações do pedido selecionado; |
-| 5. Aceita o pedido de manutenção; | 6. Registra o aceite da solicitação de serviço de manutenção; <br> 7. Notifica Empresa Contratante sobre o aceite. |
-
-<br>
-
-### Fluxo Alternativo - Recusa da Solicitação de Manutenção
-
-| Ações do Ator | Ações do Sistema |
-| -------- | ------- | 
-| 1. Acessa lista de solicitações em andamento, na aba "Atualizar pedidos em andamento"; | 2. Sistema fornece lista de solicitações; |
-| 3. Escolhe o serviço de manutenção desejado para tomada da decisão; | 4. Retorna informações do pedido selecionado; |
-| 5. Recusa o pedido de manutenção; | 6. Registra a recusa da solicitação de serviço de manutenção; <br> 7. Notifica Empresa Contratante sobre a recusa. |
+| 5. Aceita o pedido de manutenção; | 6. Registra a decisão da solicitação de serviço de manutenção; <br> 7. Notifica Empresa Contratante sobre a decisão. |
