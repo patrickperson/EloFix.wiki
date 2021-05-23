@@ -15,7 +15,7 @@ RA: 11.117.015-5
 7. Empresa Contratante preenche os dados solicitados, realizando o pagamento;
 8. Sistema envia solicitação de pagamento para banco credenciado;
 9. Empresa Contratada emite Nota Fiscal e disponibiliza no sistema;
-10. Registro do Serviço como realizado;
+10. Sistema atualiza status da atividade de manutenção.
 
 ***
 
