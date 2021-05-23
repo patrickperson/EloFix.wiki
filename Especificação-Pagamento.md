@@ -32,6 +32,8 @@ RA: 11.117.015-5
 ### Explicação Básica do Fluxo
 O pagamento é realizado pela Empresa Contratante em duas situações: 50% antes da realização do serviço, e 50% após a aprovação do serviço realizado.
 
+<br>
+
 ### Fluxo Principal - Primeiro Pagamento
 
 | Ações do Ator | Ações do Sistema |
