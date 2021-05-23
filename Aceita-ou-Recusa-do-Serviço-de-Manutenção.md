@@ -3,7 +3,7 @@ Patrick de Sousa Pessoa
 RA: 11.117.406-6
 
 
-## Especificação de Aceite ou Recusa de Solicitação de Manutenção
+## Especificação de Aceite ou Recusa de Solicitação de Serviço de Manutenção
 
 <img src="https://github.com/patrickperson/EloFix/blob/main/Solicitação_Metade_5.PNG" width="1000">
 
@@ -12,13 +12,13 @@ RA: 11.117.406-6
 
 ***
 
-### Aceite ou Recusa de Solicitação - Visão do cliente
+### Aceite ou Recusa de Solicitação de Serviço de Manutenção - Visão do cliente
 
 
 |   | Aceite ou Recusa de Solicitação |
 | -------- | ------- | 
 | Identificador | CM002 |
-| Atores | Principal: Empresa Candidata |
+| Atores | Principal: Empresa Candidata <br> Secundário: Empresa Contratante |
 | Sumário  | Método utilizado pela Empresa Contratante para selecionar a Empresa Contratada |
 | Complexidade  | Média |
 | Pré-Condições | Empresa deve estar logada no sistema Elofix |
