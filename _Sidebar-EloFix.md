@@ -34,5 +34,5 @@ Protótipos de Tela
 Diagramas de Sequência
 
 * [Diagrama de Sequência | CM001 Solicitação de Serviço de Manutenção](https://github.com/patrickperson/EloFix/wiki/Diagrama-de-Sequência-%7C-CM001-Solicitação-de-Serviço-de-Manutenção)
-* [Diagrama de Sequência | CM002 Aceite ou Recusa da Solicitação de Serviço de Manutenção](https://github.com/patrickperson/EloFix/wiki/Diagrama-de-Sequência-%7C-CM002-Aceite-ou-Recusa-de-Manutenção)
+* [Diagrama de Sequência | CM002 Aceite ou Recusa da Solicitação de Serviço de Manutenção](https://github.com/patrickperson/EloFix/wiki/Diagrama-de-Sequência-%7C-CM002-Aceite-ou-Recusa-de-Solicitação-de-Serviço-de-Manutenção)
 * [Diagrama de Sequência | CM003 Pagamento](https://github.com/patrickperson/EloFix/wiki/Diagrama-de-Sequência-%7C-CM003-Pagamento)
