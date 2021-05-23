@@ -32,7 +32,7 @@ Classe-filha da Classe Empresa, portanto herda seus atributos.
 
 ### _Empresa Contratada_
 
-Classe-herança da Classe Empresa Candidata, Gerada através da Seleção realizada pela Empresa Contratante, herdando os atributos de sua Classe-mãe.
+Classe-filha da Classe Empresa Candidata, Gerada através da Seleção realizada pela Empresa Contratante, herdando os atributos de sua Classe-mãe.
 
 <br>
 
