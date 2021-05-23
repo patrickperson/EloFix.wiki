@@ -46,6 +46,6 @@ Empresa Contratante, através da plataforma EloFix, realiza a escolha de qual Em
 
 ## Pagamento
 
-Empresa Contratante realiza o pagamento à Empresa Contratada em duas etapas (Antes e Após a prestação do serviço)
+Empresa Contratante realiza o pagamento à Empresa Contratada em duas etapas (Antes e Após a prestação do serviço de manutenção)
 
 <img src="https://github.com/patrickperson/EloFix/blob/main/Pagamento_Pn_v4.PNG" width="1000">
