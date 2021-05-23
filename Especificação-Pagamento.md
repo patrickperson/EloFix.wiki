@@ -5,7 +5,7 @@ RA: 11.117.015-5
 ## Especificação do Processo de Pagamento
 
 
-<img src="https://github.com/patrickperson/EloFix/blob/main/Pagamento_Pn_v3.PNG" width="1000">
+<img src="https://github.com/patrickperson/EloFix/blob/main/Pagamento_Pn_v4.PNG" width="1000">
 
 <br>
 <br>
