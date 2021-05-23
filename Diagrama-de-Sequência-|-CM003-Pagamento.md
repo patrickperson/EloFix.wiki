@@ -17,6 +17,8 @@ RA: 11.117.015-5
 9. Empresa Contratada emite Nota Fiscal e disponibiliza no sistema;
 10. Registro do Serviço como realizado;
 
+***
+
 ## Diagrama de Sequência Inicial
 
 <img src="https://github.com/patrickperson/EloFix/blob/main/DS_Pagam_Simples_v2.PNG" width="500">
