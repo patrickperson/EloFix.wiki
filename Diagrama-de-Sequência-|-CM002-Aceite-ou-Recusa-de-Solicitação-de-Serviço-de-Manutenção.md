@@ -16,10 +16,10 @@ RA: 11.117.406-6
 ***
 
 ## Diagrama de Sequência Inicial
-<img src="https://github.com/patrickperson/EloFix/blob/main/CM002_Full.PNG" width="500">
+<img src="https://github.com/patrickperson/EloFix/blob/main/CM002_simples.PNG" width="500">
 
 ***
 
 ## Diagrama de Sequência Completo
 
-<img src="https://github.com/patrickperson/EloFix/blob/main/DS_Pagam_Full_P2.png" width="1000">
+<img src="https://github.com/patrickperson/EloFix/blob/main/CM002_Full.PNG" width="1000">
