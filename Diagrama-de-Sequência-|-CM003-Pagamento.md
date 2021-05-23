@@ -20,7 +20,7 @@ RA: 11.117.015-5
 
 ## Diagrama de Sequência Inicial
 
-<img src="https://github.com/patrickperson/EloFix/blob/main/SequencDiagr_Pagamento_Simples3.PNG" width="300">
+<img src="https://github.com/patrickperson/EloFix/blob/main/SequencDiagr_Pagamento_Simples3.PNG" width="350">
 
 
 ***
