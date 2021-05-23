@@ -29,7 +29,7 @@ Classe-filha de Empresa, portanto herda seus atributos.
 
 <br>
 
-### _Serviço Manutenção_
+### _Serviço de Manutenção_
 
 A Classe Atividade Manutenção guarda a informação de Status do serviço de manutenção.
 
