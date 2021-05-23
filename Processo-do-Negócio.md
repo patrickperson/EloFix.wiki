@@ -14,7 +14,7 @@ Abaixo estão as categorias do nosso Processo de Negócio.
 ## Cadastro
 Empresa Contratante e Empresa Contratada realizam seus cadastros na plataforma.
 
-<img src="https://github.com/patrickperson/EloFix/blob/main/Cadastro_Pn.PNG" width="1000">
+<img src="https://github.com/patrickperson/EloFix/blob/main/Cadastro_Pn2.PNG" width="1000">
 
 ***
 
@@ -22,7 +22,7 @@ Empresa Contratante e Empresa Contratada realizam seus cadastros na plataforma.
 ## Solicitação de Manutenção
 Empresa Contratante, através da plataforma EloFix, realiza o pedido do serviço, enquanto Empresa contratada recebe e trata o pedido de manutenção.
 
-<img src="https://github.com/patrickperson/EloFix/blob/main/Solicitação_Metade.v2.PNG" width="1000">
+<img src="https://github.com/patrickperson/EloFix/blob/main/Solicitação_Metade.v3.PNG" width="1000">
 
 
 ***
@@ -31,7 +31,7 @@ Empresa Contratante, através da plataforma EloFix, realiza o pedido do serviço
 ## Aceite ou Recusa da Solicitação de Manutenção
 Empresa Contratante, através da plataforma EloFix, realiza a escolha de qual Empresa Candidata realizará o serviço, ou seja, se tornará a Empresa Contratada.
 
-<img src="https://github.com/patrickperson/EloFix/blob/main/Solicitação_Metade_2.3.PNG" width="1000">
+<img src="https://github.com/patrickperson/EloFix/blob/main/Solicitação_Metade_3.PNG" width="1000">
 
 
 ***
@@ -40,4 +40,4 @@ Empresa Contratante, através da plataforma EloFix, realiza a escolha de qual Em
 
 Empresa Contratante realiza o pagamento à Empresa Contratada em duas etapas (Antes e Após a prestação do serviço)
 
-<img src="https://github.com/patrickperson/EloFix/blob/main/Pagamento_Pn_v3.PNG" width="1000">
+<img src="https://github.com/patrickperson/EloFix/blob/main/Pagamento_Pn_v4.PNG" width="1000">
