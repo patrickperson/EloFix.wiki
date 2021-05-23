@@ -26,6 +26,6 @@ Formação: Engenharia Elétrica, ênfase em Computação (2021)/ FEI, São Bern
 <img src="https://github.com/patrickperson/EloFix/blob/a61c5ea2d47e357d6ec1f37ec36dfaa3b16fc2dc/Patrick.PNG
 " width="400">
 
-21 anos / Estagiário / Huawei Brasil- São Paulo/SP
+21 anos / Estagiário / TS Infraestrutura - São Paulo/SP
 <br>
 Formação: Engenharia Elétrica, ênfase em Computação (2021)/ FEI, São Bernardo do Campo, SP, Brasil.
