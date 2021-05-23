@@ -15,18 +15,38 @@ A Classe Empresa é a classe-mãe abstrata dos atores do sistema (Empresa Contra
 | CNPJ | Cadastro Nacional da Pessoa Jurídica - Número de Identificação da Empresa |
 | Razão Social | Nome jurídico, o qual vai nos contratos e documentos oficiais do negócio |
 | Ramo de Atuação | Segmento do mercado no qual a empresa está inserida |
-<br>
-
-### _Empresa Contratada_
-
-Classe-filha de Empresa, portanto herda seus atributos.
-
+| Endereço | Local onde se encontra a Empresa |
 <br>
 
 ### _Empresa Contratante_
 
-Classe-filha de Empresa, portanto herda seus atributos.
+Classe-filha da Classe Empresa, portanto herda seus atributos.
 
+<br>
+
+### _Empresa Candidata_
+
+Classe-filha da Classe Empresa, portanto herda seus atributos.
+
+<br>
+
+### _Empresa Contratada_
+
+Classe-herança da Classe Empresa Candidata, Gerada através da Seleção realizada pela Empresa Contratante, herdando os atributos de sua Classe-mãe.
+
+<br>
+
+### _Solicitação de Manutenção_
+
+Quando a Empresa Contratante deseja adquirir um Serviço de Manutenção, a Classe Solicitação de Manutenção é gerada, guardando as informações necessárias para a realização do Serviço.
+
+| Atributos | Descrição |
+| -------- | ------- | 
+| Localidade da Empresa | Local onde a empresa se encontra |
+| Data limite de execução do pedido | Data máxima para que a Empresa Contratada realize o serviço |
+| Descrição da atividade | Informação de qual será a atividade de manutenção a ser realizada |
+| ID | Número de Identificação da Solicitação |
+| Faixa de Preço | Valor proposto para a realização do Serviço de Manutenção | 
 <br>
 
 ### _Serviço de Manutenção_
@@ -38,40 +58,13 @@ A Classe Atividade Manutenção guarda a informação de Status do serviço de m
 | Status | Mostra em qual etapa do processo de manutenção a Empresa Contratada se encontra |
 <br>
 
-### _Proposta_
+### _Resposta_
 
-A Classe Proposta guarda a informação de decisão da Empresa Contratante sobre a proposta feita pela Empresa Candidata (após contratada, se torna Empresa Contratada).
-
-| Atributos | Descrição |
-| -------- | ------- | 
-| Aceite ou Recusa de Manutenção | Informação de decisão sobre a proposta feita pela Empresa Candidata |
-| Descrição do problema | Descrição detalhada do problema a ser resolvido |
-| Valores propostos | Valores propostos pela Empresa Candidata sobre o serviço | 
-| Dados das Empresas Candidatas | Dados cadastrais das Empresas Candidatas em questão |
-<br>
-
-### _Solicitação de Manutenção_
-
-Após o aceite da proposta, essa Classe guarda as informações da Solicitação de Manutenção.
+A Classe Resposta guarda a informação de decisão da Empresa Candidata sobre a proposta feita pela Empresa Contratante.
 
 | Atributos | Descrição |
 | -------- | ------- | 
-| Localidade da Empresa | Local onde a empresa se encontra |
-| Data limite de execução do pedido | Data máxima para que a Empresa Contratada realize o serviço |
-| Descrição da atividade | Informação de qual será a atividade de manutenção a ser realizada |
-| ID | Número de Identificação da Solicitação |
-| Empresa Contratada | Nome e dados da Empresa Contratada |
-| Lista de Empresas Candidatas | Histórico de Dados das Empresas Candidatas que participaram da seleção |
-<br>
-
-### _Preferências_
-
-Composição da Classe Empresa, possuindo informações de Faixa de preço e Data limite de execução.
-
-| Atributos | Descrição |
-| -------- | ------- | 
-| Faixa de Preço | Valores limite de mínimo e máximo do preço desejado |
-| Data limite de execução | Data máxima desejada para o fim do serviço de manutenção |
+| Aceite ou Recusa | Informação de decisão sobre a proposta feita pela Empresa Candidata |
 <br>
 
 ### _Pagamento_
@@ -82,6 +75,7 @@ A Classe Pagamento contém as informações necessárias para a realização do 
 | -------- | ------- | 
 | Valor | Valor do pagamento |
 | Dados do Destinatário | Dados do responsável da Empresa Contratante para realização do pagamento |
+| Data do Pagamento | Dados sobre Data do Pagamento |
 <br>
 
 ### _Banco Credenciado_
