@@ -18,7 +18,7 @@ RA: 11.117.015-5
 |   | Realizar Pagamento |
 | -------- | ------- | 
 | Identificador | CM003 |
-| Atores | Principal: Empresa Contratante <br> Secundário: Empresa Contratada |
+| Atores | Principal: Empresa Contratante <br> Secundário: Empresa Contratada, Banco Credenciado |
 | Sumário  | Permite que a Empresa Contratante realize o pagamento para a Empresa Contratada |
 | Complexidade  | Baixa |
 | Pré-Condições | A Empresa Contratante deve estar logada no sistema Elofix <br> Empresa Contratante deve possuir pendência de pagamento |
