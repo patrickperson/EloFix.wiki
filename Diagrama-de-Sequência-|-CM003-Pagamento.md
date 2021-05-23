@@ -21,11 +21,11 @@ RA: 11.117.015-5
 
 ## Diagrama de Sequência Inicial
 
-<img src="https://github.com/patrickperson/EloFix/blob/main/DS_Pagam_Simples_v2.PNG" width="500">
+<img src="https://github.com/patrickperson/EloFix/blob/main/DiagramadeSequenciaInicial.JPG" width="500">
 
 
 ***
 
 ## Diagrama de Sequência Completo - Fluxo Principal
 
-<img src="https://github.com/patrickperson/EloFix/blob/main/DS_Pagam_Full_v3.PNG" width="1000">
+<img src="https://github.com/patrickperson/EloFix/blob/main/SequencDiagr_Pagamento_Full.PNG" width="1000">
