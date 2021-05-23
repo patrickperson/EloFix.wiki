@@ -2,7 +2,7 @@ Jonathan Fellipe Francisco Batista
 <br>
 RA: 11.117.876-0
 
-## Especificação de Criação de Solicitação
+## Especificação de Criação de Solicitação de Serviço de Manutenção
 
 <img src="https://github.com/patrickperson/EloFix/blob/main/Solicitação_Metade.v3.PNG" width="1000">
 
@@ -11,10 +11,10 @@ RA: 11.117.876-0
 
 ***
 
-### Criação de Solicitação - Visão da Empresa Contratante
+### Criação de Solicitação  de Serviço de Manutenção - Visão da Empresa Contratante
 
 
-|   | Criação de Solicitação |
+|   | Criação de Solicitação  de Serviço de Manutenção |
 | -------- | ------- | 
 | Identificador | CM001 |
 | Atores | Principal: Empresa Contratante  <br> Secundário: Não há |
