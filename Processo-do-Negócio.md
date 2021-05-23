@@ -28,7 +28,7 @@ Empresa Contratante, através da plataforma EloFix, realiza o pedido do serviço
 ***
 
 
-## Aceite ou Recusa da Solicitação de Serviço de Manutenção - Empresa Candidata
+## Aceite ou Recusa da Solicitação de Serviço de Manutenção
 Empresa Candidata, através da plataforma EloFix, decide se dejeja ou não realizar o serviço de manutenção proposto.
 
 <img src="https://github.com/patrickperson/EloFix/blob/main/Solicitação_Metade_5.PNG" width="1000">
@@ -36,7 +36,7 @@ Empresa Candidata, através da plataforma EloFix, decide se dejeja ou não reali
 
 ***
 
-## Aceite ou Recusa da Solicitação de Serviço de Manutenção - Empresa Contratante
+## Seleção da Empresa Candidata
 Empresa Contratante, através da plataforma EloFix, realiza a escolha de qual Empresa Candidata realizará o serviço, ou seja, qual se tornará a Empresa Contratada.
 
 <img src="https://github.com/patrickperson/EloFix/blob/main/Solicitação_Metade_4.MAIS.PNG" width="1000">
