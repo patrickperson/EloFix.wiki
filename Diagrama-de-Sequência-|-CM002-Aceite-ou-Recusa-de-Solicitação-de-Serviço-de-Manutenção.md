@@ -4,9 +4,7 @@ Patrick de Sousa Pessoa
 <br>
 RA: 11.117.406-6
 
-## Diagrama de Sequência Inicial
-
-Passo a passo:
+## Passo a passo:
 
 1. Empresa Candidata acessa lista de solicitações em andamento;
 2. Sistema fornece lista de solicitações em andamento;
@@ -15,11 +13,13 @@ Passo a passo:
 5. Empresa Candidata faz a tomada de decisão;
 6. Sistema registra a decisão.
 
-<img src="https://github.com/patrickperson/EloFix/blob/main/DS_Pagam_Simples_P3.png" width="500">
+***
 
+## Diagrama de Sequência Inicial
+<img src="https://github.com/patrickperson/EloFix/blob/main/DS_Pagam_Simples_P3.png" width="500">
 
 ***
 
-## Diagrama de Sequência Completo - Fluxo Principal
+## Diagrama de Sequência Completo
 
 <img src="https://github.com/patrickperson/EloFix/blob/main/DS_Pagam_Full_P2.png" width="1000">
