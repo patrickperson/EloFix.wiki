@@ -15,7 +15,7 @@ Diagramas
 Especificações
 
 * [Especificação | CM001 Solicitação de Serviço de Manutenção](https://github.com/patrickperson/EloFix/wiki/Criação-de-Solicitação-de-Serviço-de-Manutenção)
-* [Especificação | CM002 Aceite ou Recusa da Solicitação de Serviço de Manutenção](https://github.com/patrickperson/EloFix/wiki/Aceite-ou-Recusa-do-Serviço-de-Manutenção)
+* [Especificação | CM002 Aceite ou Recusa da Solicitação de Serviço de Manutenção](https://github.com/patrickperson/EloFix/wiki/Aceite-ou-Recusa-da-Solicitação-de-Serviço-de-Manutenção)
 * [Especificação | CM003 Pagamento](https://github.com/patrickperson/EloFix/wiki/Especificação-Pagamento)
 <br>
 
