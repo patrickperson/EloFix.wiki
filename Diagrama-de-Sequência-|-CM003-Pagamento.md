@@ -4,9 +4,7 @@ Beatriz Barsocchi Testa
 <br>
 RA: 11.117.015-5
 
-## Diagrama de Sequência Inicial
-
-Passo a passo:
+## Passo a passo:
 
 1. Empresa Contratante acessa a lista de solicitações em andamento;
 2. Sistema fornece lista de solicitações em andamento;
@@ -14,10 +12,12 @@ Passo a passo:
 4. Sistema retorna informações do serviço com pagamento pendente;
 5. Empresa Contratante seleciona pendência de pagamento;
 6. Sistema exibe tela de pagamento;
-7. Empresa Contratante preenche os dados solicitados;
+7. Empresa Contratante preenche os dados solicitados, realizando o pagamento;
 8. Sistema envia solicitação de pagamento para banco credenciado;
 9. Empresa Contratada emite Nota Fiscal e disponibiliza no sistema;
 10. Registro do Serviço como realizado;
+
+## Diagrama de Sequência Inicial
 
 <img src="https://github.com/patrickperson/EloFix/blob/main/DS_Pagam_Simples_v2.PNG" width="500">
 
