@@ -18,22 +18,35 @@ RA: 11.117.406-6
 |   | Aceite ou Recusa de Solicitação |
 | -------- | ------- | 
 | Identificador | CM002 |
-| Atores | Principal: Empresa Contratante <br> Secundário: Empresas Candidatas |
+| Atores | Principal: Empresa Candidata |
 | Sumário  | Método utilizado pela Empresa Contratante para selecionar a Empresa Contratada |
 | Complexidade  | Média |
-| Pré-Condições | Empresa logada no sistema Elofix |
-| Pós-Condições | Definição da Empresa Candidata selecionada; <br> Empresa Contratada é notificada; <br> Prosseguir para processo de pagamento para Empresa Contratada. |
+| Pré-Condições | Empresa deve estar logada no sistema Elofix |
+| Pós-Condições | Decisão da Empresa Candidata; <br> Empresa Contratante é notificada; <br> Prosseguir para processo de seleção da Empresa Candidata. |
 | Ponto de Inclusão | Não há |
 | Ponto de Exclusão | Não há |
 
 
 ***
+### Explicação Básica do Fluxo
+Empresa Candidata registra no sistema de aceita ou recusa a Solicitação de Manutenção apresentada pelo sistema.
 
-### Fluxo Principal
+<br>
 
+### Fluxo Principal - Aceite da Solicitação de Manutenção
 
 | Ações do Ator | Ações do Sistema |
 | -------- | ------- | 
-| 1. Empresa Candidata acessa lista de solicitações em andamento; | 2. Sistema fornece lista de solicitações; |
-| 3. Empresa Candidata acessa pedido de manutenção específico; | 4. Sistema fornece informações do pedido específico; |
-| 5. Empresa Candidata aceita/recusa o pedido de manutenção; | 6. Empresa Contratante é notificada sobre as Empresas Candidatas que aceitaram o pedido; |
+| 1. Acessa lista de solicitações em andamento, na aba "Atualizar pedidos em andamento"; | 2. Sistema fornece lista de solicitações; |
+| 3. Escolhe o serviço de manutenção desejado para tomada da decisão; | 4. Retorna informações do pedido selecionado; |
+| 5. Aceita o pedido de manutenção; | 6. Registra o aceite da solicitação de serviço de manutenção; <br> 7. Notifica Empresa Contratante sobre o aceite |
+
+<br>
+
+### Fluxo Alternativo - Recusa da Solicitação de Manutenção
+
+| Ações do Ator | Ações do Sistema |
+| -------- | ------- | 
+| 1. Acessa lista de solicitações em andamento, na aba "Atualizar pedidos em andamento"; | 2. Sistema fornece lista de solicitações; |
+| 3. Escolhe o serviço de manutenção desejado para tomada da decisão; | 4. Retorna informações do pedido selecionado; |
+| 5. Recusa o pedido de manutenção; | 6. Registra a recusa da solicitação de serviço de manutenção; <br> 7. Notifica Empresa Contratante sobre a recusa |
