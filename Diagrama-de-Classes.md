@@ -1,4 +1,4 @@
-<img src="https://github.com/patrickperson/EloFix/blob/main/Diagrama%20de%20Classes_v4.PNG" width="1000">
+<img src="https://github.com/patrickperson/EloFix/blob/main/Diagrama%20de%20Classes_v5.PNG" width="1000">
 
 
 ***
@@ -29,16 +29,7 @@ Classe-filha de Empresa, portanto herda seus atributos.
 
 <br>
 
-### _Filiais_
-
-Agregação da Classe Empresa, possuindo adicionalmente o Endereço como objeto adicional.
-
-| Atributos | Descrição |
-| -------- | ------- | 
-| Endereço | Local onde a Empresa possui sua filial |
-<br>
-
-### _Atividade Manutenção_
+### _Serviço Manutenção_
 
 A Classe Atividade Manutenção guarda a informação de Status do serviço de manutenção.
 
