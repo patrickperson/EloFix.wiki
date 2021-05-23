@@ -19,8 +19,8 @@ Empresa Contratante e Empresa Contratada realizam seus cadastros na plataforma.
 ***
 
 
-## Solicitação de Manutenção
-Empresa Contratante, através da plataforma EloFix, realiza o pedido do serviço, enquanto Empresa contratada recebe e trata o pedido de manutenção.
+## Solicitação de Serviço de Manutenção
+Empresa Contratante, através da plataforma EloFix, realiza o pedido do serviço, enquanto Empresa contratada recebe e trata o pedido de serviço de manutenção.
 
 <img src="https://github.com/patrickperson/EloFix/blob/main/Solicitação_Metade.v3.PNG" width="1000">
 
