@@ -8,10 +8,16 @@ RA: 11.117.015-5
 
 Passo a passo:
 
-1. Empresa Contratante verifica pendência;
-2. Sistema disponibiliza pagamento;
-3. Empresa Contratante realiza pagamento;
-4. Sistema disponibiliza Nota Fiscal.
+1. Empresa Contratante acessa a lista de solicitações em andamento;
+2. Sistema fornece lista de solicitações em andamento;
+3. Empresa Contratante escolhe o serviço de manutenção desejado;
+4. Sistema retorna informações do serviço com pagamento pendente;
+5. Empresa Contratante seleciona pendência de pagamento;
+6. Sistema exibe tela de pagamento;
+7. Empresa Contratante preenche os dados solicitados;
+8. Sistema envia solicitação de pagamento para banco credenciado;
+9. Empresa Contratada emite Nota Fiscal e disponibiliza no sistema;
+10. Registro do Serviço como realizado;
 
 <img src="https://github.com/patrickperson/EloFix/blob/main/DS_Pagam_Simples_v2.PNG" width="500">
 
