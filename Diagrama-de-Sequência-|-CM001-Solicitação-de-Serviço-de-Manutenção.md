@@ -8,12 +8,12 @@ RA: 11.117.876-0
 
 Passo a passo:
 
-1. Empresa Contratante preenche os dados de solicitação.
-2. Sistema solicita a confirmação dos dados.
-3. Empresa Contratante confirma os dados.
-4. Sistema verifica a consistência dos dados preenchidos.
-5. Caso esteja tudo certo, a empresa contratante confirma o envio da solicitação.
-6. Sistema realiza filtro de preferências para empresa candidatas e envia notificação de aceite para candidatas em potencial.
+1. Empresa Contratante inicia uma nova solicitação.
+2. Empresa Contratante preenche os dados de solicitação.
+3. O sistema verifica e exibe a consistência dos dados preenchidos.
+4. Empresa Contratante confirma a ação de envio da solicitação de manutenção;
+5. O sistema informa a confirmação do envio de manutenção.
+6. O sistema realiza filtro de preferências e envia notificação de aceite para candidatas em potencial.
 
 <img src="" width="700">
 
