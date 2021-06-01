@@ -4,7 +4,7 @@ Jonathan Fellipe Francisco Batista
 <br>
 RA: 11.117.876-0
 
-<br>
+
 Beatriz Barsocchi Testa
 <br>
 RA: 11.117.015-5
