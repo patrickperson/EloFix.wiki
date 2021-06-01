@@ -52,6 +52,7 @@ Quando a Empresa Contratante deseja adquirir um Serviço de Manutenção, a Clas
 | Faixa de Preço | Valor proposto para a realização do Serviço de Manutenção | 
 
 Possui as funções acessa_solicitacoes(), acessa_servico() e cria_solicitacao().
+
 <br>
 
 ### _Serviço de Manutenção_
@@ -72,6 +73,7 @@ A Classe Resposta guarda a informação de decisão da Empresa Candidata sobre a
 | Aceite ou Recusa | Informação de decisão sobre a proposta feita pela Empresa Candidata |
 
 Possui a função envia_decisao().
+
 <br>
 
 ### _Pagamento_
@@ -85,6 +87,7 @@ A Classe Pagamento contém as informações necessárias para a realização do 
 | Data do Pagamento | Dados sobre Data do Pagamento |
 
 Possui as funções busca_pagamento() e confirma_pagamento(dados, valor).
+
 <br>
 
 ### _Banco Credenciado_
@@ -96,6 +99,7 @@ A Classe Banco Credenciado é responsável por realizar o processamento do pagam
 | Processamento do Pagamento | Processamento do pagamento realizado pela Empresa Contratante para a Empresa Contratada |
 
 Possui a função processamento_bando().
+
 <br>
 
 
