@@ -16,6 +16,9 @@ A Classe Empresa é a classe-mãe abstrata dos atores do sistema (Empresa Contra
 | Razão Social | Nome jurídico, o qual vai nos contratos e documentos oficiais do negócio |
 | Ramo de Atuação | Segmento do mercado no qual a empresa está inserida |
 | Endereço | Local onde se encontra a Empresa |
+
+Possui a função verifica_dados().
+
 <br>
 
 ### _Empresa Contratante_
@@ -47,6 +50,8 @@ Quando a Empresa Contratante deseja adquirir um Serviço de Manutenção, a Clas
 | Descrição da atividade | Informação de qual será a atividade de manutenção a ser realizada |
 | ID | Número de Identificação da Solicitação |
 | Faixa de Preço | Valor proposto para a realização do Serviço de Manutenção | 
+
+Possui as funções acessa_solicitacoes(), acessa_servico() e cria_solicitacao().
 <br>
 
 ### _Serviço de Manutenção_
@@ -65,6 +70,8 @@ A Classe Resposta guarda a informação de decisão da Empresa Candidata sobre a
 | Atributos | Descrição |
 | -------- | ------- | 
 | Aceite ou Recusa | Informação de decisão sobre a proposta feita pela Empresa Candidata |
+
+Possui a função envia_decisao().
 <br>
 
 ### _Pagamento_
@@ -76,6 +83,8 @@ A Classe Pagamento contém as informações necessárias para a realização do 
 | Valor | Valor do pagamento |
 | Dados do Destinatário | Dados do responsável da Empresa Contratante para realização do pagamento |
 | Data do Pagamento | Dados sobre Data do Pagamento |
+
+Possui as funções busca_pagamento() e confirma_pagamento(dados, valor).
 <br>
 
 ### _Banco Credenciado_
@@ -85,6 +94,8 @@ A Classe Banco Credenciado é responsável por realizar o processamento do pagam
 | Atributos | Descrição |
 | -------- | ------- | 
 | Processamento do Pagamento | Processamento do pagamento realizado pela Empresa Contratante para a Empresa Contratada |
+
+Possui a função processamento_bando().
 <br>
 
 
@@ -95,4 +106,6 @@ A Classe Nota Fiscal contém as informações do pagamento realizado.
 | Atributos | Descrição |
 | -------- | ------- | 
 | Informações do Pagamento | Contém as informações do pagamento, como valor, dados do beneficiado, pagador |
+
+Possui a função busca_nota_fiscal(dados, valor).
 <br>
