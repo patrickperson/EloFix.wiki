@@ -1,4 +1,4 @@
-ELOFIX SOLUÇÕES DE MANUTENCAO MATERIAIS ELETRONICOS LTDA
+**ELOFIX SOLUÇÕES DE MANUTENCAO MATERIAIS ELETRONICOS LTDA**
 
 * [Home](https://github.com/patrickperson/EloFix/wiki)
 * [Sobre a Empresa](https://github.com/patrickperson/EloFix/wiki/Sobre-a-Empresa)
