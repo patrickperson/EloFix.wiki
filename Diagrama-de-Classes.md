@@ -36,7 +36,7 @@ Classe-filha da Classe Empresa Candidata, Gerada através da Seleção realizada
 
 <br>
 
-### _Solicitação de Manutenção_
+### _Solicitação de Serviço de Manutenção_
 
 Quando a Empresa Contratante deseja adquirir um Serviço de Manutenção, a Classe Solicitação de Manutenção é gerada, guardando as informações necessárias para a realização do Serviço.
 
