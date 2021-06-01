@@ -20,7 +20,9 @@ Passo a passo:
 5. O sistema informa a confirmação do envio de manutenção.
 6. O sistema realiza filtro de preferências e envia notificação de aceite para candidatas em potencial.
 
-<img src="https://github.com/patrickperson/EloFix/blob/main/solic_seq1.PNG" width="500">
+<br>
+
+<img src="https://github.com/patrickperson/EloFix/blob/main/solic_seq1.PNG" width="350">
 
 ***
 
