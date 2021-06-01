@@ -8,7 +8,7 @@
 <br>
 
 Diagramas
-* [Casos de Uso](https://github.com/patrickperson/EloFix/wiki/Caso-de-Uso)
+* [Caso de Uso](https://github.com/patrickperson/EloFix/wiki/Caso-de-Uso)
 * [Diagrama de Classes](https://github.com/patrickperson/EloFix/wiki/Diagrama-de-Classes)
 * Diagrama de Componentes
 <br>
