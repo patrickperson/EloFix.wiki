@@ -37,5 +37,5 @@ RA: 11.117.876-0
 
 | Ações do Ator | Ações do Sistema |
 | -------- | ------- | 
-| 1. Seleciona a opção de realizar uma nova solicitação; <br> 2. Preenche os dados para solicitação de serviço de manutenção; | 3. Verifica e exibe a consistência dos dados preenchidos; | 4. Notifica à Empresa Contratante sobre inconsistências nos dados preenchidos, solicitando correção; |
-| 5. Refaz o preenchimento, corrigindo os campos apontados como incorretos; <br> 6. Confirma a ação de envio da solicitação de serviço de manutenção; | 7. Informa a confirmação do envio de serviço de manutenção; <br> 8. Realiza filtro de preferências para empresa candidatas e envia notificação de aceite para candidatas em potencial; |
+| 1. Seleciona a opção de realizar uma nova solicitação; <br> 2. Preenche os dados para solicitação de serviço de manutenção; | 3. Verifica e exibe a inconsistência dos dados preenchidos, solicitando correção; |
+| 4. Refaz o preenchimento, corrigindo os campos apontados como incorretos; <br> 5. Confirma a ação de envio da solicitação de serviço de manutenção; | 6. Informa a confirmação do envio de serviço de manutenção; <br> 7. Realiza filtro de preferências para empresa candidatas e envia notificação de aceite para candidatas em potencial; |
