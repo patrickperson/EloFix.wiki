@@ -20,14 +20,10 @@ Passo a passo:
 5. O sistema informa a confirmação do envio de manutenção.
 6. O sistema realiza filtro de preferências e envia notificação de aceite para candidatas em potencial.
 
-<img src="" width="700">
-
-![](https://github.com/patrickperson/EloFix/blob/main/DiagramadeSequenciaInicial.JPG)
+<img src="https://github.com/patrickperson/EloFix/blob/main/solic_seq1.PNG" width="500">
 
 ***
 
 ## Diagrama de Sequência Completo - Fluxo Principal
 
-<img src="" width="1000">
-
-![](https://github.com/patrickperson/EloFix/blob/main/DiagramaSequenciaCompleto.JPG)
+<img src="https://github.com/patrickperson/EloFix/blob/main/solic_seq2.PNG" width="1000">
