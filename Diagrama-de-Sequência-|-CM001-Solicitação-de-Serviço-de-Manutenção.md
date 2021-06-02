@@ -5,10 +5,6 @@ Jonathan Fellipe Francisco Batista
 RA: 11.117.876-0
 
 
-Beatriz Barsocchi Testa
-<br>
-RA: 11.117.015-5
-
 ## Diagrama de Sequência Inicial
 
 Passo a passo:
