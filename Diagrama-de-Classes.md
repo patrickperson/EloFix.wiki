@@ -50,7 +50,7 @@ Quando a Empresa Contratante deseja adquirir um Serviço de Manutenção, a Clas
 | ID | Número de Identificação da Solicitação |
 | Faixa de Preço | Valor proposto para a realização do Serviço de Manutenção | 
 
-Possui as funções acessa_solicitacoes(), acessa_servico() e registra_resposta().
+Possui as funções get_lista_solicitacoes(), get_servico_especifico(), acessa_solicitacao(), get_solicitacoes() e get_servico().
 
 <br>
 
@@ -83,7 +83,7 @@ A Classe Pagamento contém as informações necessárias para a realização do 
 | Dados do Destinatário | Dados do responsável da Empresa Contratante para realização do pagamento |
 | Data do Pagamento | Dados sobre Data do Pagamento |
 
-Possui as funções registra_pagamento(dados, valor) e cria_nota_fiscal(dados, valor, data).
+Possui as funções registra_pagamento(dados, valor), cria_nota_fiscal(dados, valor, data) e get_pagamento().
 
 <br>
 
