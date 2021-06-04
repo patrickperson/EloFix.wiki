@@ -1,4 +1,4 @@
-<img src="https://github.com/patrickperson/EloFix/blob/main/Diagrama%20de%20Classes_v13.PNG" width="1000">
+<img src="https://github.com/patrickperson/EloFix/blob/main/Diagrama%20de%20Classes_v14.PNG" width="1000">
 
 
 ***
