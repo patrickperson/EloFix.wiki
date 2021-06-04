@@ -22,6 +22,7 @@ A Classe Empresa é a classe-mãe abstrata dos atores do sistema (Empresa Contra
 ### _Empresa Contratante_
 
 Classe-filha da Classe Empresa, portanto herda seus atributos.
+<br>
 Possui as funções gera_solicitacao(preco, data, descricao, localidade) e agrega_dados(decricao, faixa de preco, limite).
 
 <br>
