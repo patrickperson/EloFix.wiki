@@ -40,6 +40,6 @@
 
 ## Diagrama de Componentes
 
-* [Diagrama de Componentes | CM001 Solicitação de Serviço de Manutenção]
+* [Diagrama de Componentes | CM001 Solicitação de Serviço de Manutenção](https://github.com/patrickperson/EloFix/wiki/Diagrama-de-Componentes-%7C-CM001-Solicitação-de-Serviço-de-Manutenção)
 * [Diagrama de Sequência | CM002 Aceite ou Recusa da Solicitação de Serviço de Manutenção]
 * [Diagrama de Sequência | CM003 Pagamento]
