@@ -1,3 +1,7 @@
+Analisado e corrigido por todos os integrantes. 
+<br>
+Responsável da atividade:
+
 Patrick de Sousa Pessoa
 <br>
 RA: 11.117.406-6
