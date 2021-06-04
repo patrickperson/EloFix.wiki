@@ -28,4 +28,4 @@ Passo a passo:
 
 ## Diagrama de Sequência Completo - Fluxo Principal
 
-<img src="https://github.com/patrickperson/EloFix/blob/main/solic_seq6.PNG" width="1000">
+<img src="https://github.com/patrickperson/EloFix/blob/main/solic_seq8.PNG" width="1000">
