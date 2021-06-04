@@ -4,4 +4,4 @@ Analisado e corrigido por todos os integrantes.
 
 ## Diagrama de Pacotes
 
-<img src="" width="500">
+<img src="https://github.com/patrickperson/EloFix/blob/main/Componentes.PNG" width="500">
