@@ -3,14 +3,13 @@
 * [Home](https://github.com/patrickperson/EloFix/wiki)
 * [Sobre a Empresa](https://github.com/patrickperson/EloFix/wiki/Sobre-a-Empresa)
 * [Equipe](https://github.com/patrickperson/EloFix/wiki/Sobre-o-time)
-* [Lista de Atividades de Negócio](https://github.com/patrickperson/EloFix/wiki/Lista-de-Atividades-do-Neg%C3%B3cio)
-* [Processos do Negócio](https://github.com/patrickperson/EloFix/wiki/Processo-do-Negócio)
 <br>
 
-Diagramas
+Informações-Base do Negócio
+* [Lista de Atividades de Negócio](https://github.com/patrickperson/EloFix/wiki/Lista-de-Atividades-do-Neg%C3%B3cio)
+* [Processos do Negócio](https://github.com/patrickperson/EloFix/wiki/Processo-do-Negócio)
 * [Caso de Uso](https://github.com/patrickperson/EloFix/wiki/Caso-de-Uso)
 * [Diagrama de Classes](https://github.com/patrickperson/EloFix/wiki/Diagrama-de-Classes)
-* Diagrama de Componentes
 <br>
 
 Especificações
@@ -37,3 +36,9 @@ Diagramas de Sequência
 * [Diagrama de Sequência | CM001 Solicitação de Serviço de Manutenção](https://github.com/patrickperson/EloFix/wiki/Diagrama-de-Sequência-%7C-CM001-Solicitação-de-Serviço-de-Manutenção)
 * [Diagrama de Sequência | CM002 Aceite ou Recusa da Solicitação de Serviço de Manutenção](https://github.com/patrickperson/EloFix/wiki/Diagrama-de-Sequência-%7C-CM002-Aceite-ou-Recusa-de-Solicitação-de-Serviço-de-Manutenção)
 * [Diagrama de Sequência | CM003 Pagamento](https://github.com/patrickperson/EloFix/wiki/Diagrama-de-Sequência-%7C-CM003-Pagamento)
+
+Diagrama de Componentes
+
+* [Diagrama de Componentes | CM001 Solicitação de Serviço de Manutenção]
+* [Diagrama de Sequência | CM002 Aceite ou Recusa da Solicitação de Serviço de Manutenção]
+* [Diagrama de Sequência | CM003 Pagamento]
