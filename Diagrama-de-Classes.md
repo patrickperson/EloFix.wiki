@@ -17,13 +17,12 @@ A Classe Empresa é a classe-mãe abstrata dos atores do sistema (Empresa Contra
 | Ramo de Atuação | Segmento do mercado no qual a empresa está inserida |
 | Endereço | Local onde se encontra a Empresa |
 
-Possui a função verifica_dados().
-
 <br>
 
 ### _Empresa Contratante_
 
 Classe-filha da Classe Empresa, portanto herda seus atributos.
+Possui as funções gera_solicitacao(preco, data, descricao, localidade) e agrega_dados(decricao, faixa de preco, limite).
 
 <br>
 
@@ -51,7 +50,7 @@ Quando a Empresa Contratante deseja adquirir um Serviço de Manutenção, a Clas
 | ID | Número de Identificação da Solicitação |
 | Faixa de Preço | Valor proposto para a realização do Serviço de Manutenção | 
 
-Possui as funções acessa_solicitacoes(), acessa_servico() e cria_solicitacao().
+Possui as funções acessa_solicitacoes(), acessa_servico() e registra_resposta().
 
 <br>
 
@@ -72,8 +71,6 @@ A Classe Resposta guarda a informação de decisão da Empresa Candidata sobre a
 | -------- | ------- | 
 | Aceite ou Recusa | Informação de decisão sobre a proposta feita pela Empresa Candidata |
 
-Possui a função envia_decisao().
-
 <br>
 
 ### _Pagamento_
@@ -86,7 +83,7 @@ A Classe Pagamento contém as informações necessárias para a realização do 
 | Dados do Destinatário | Dados do responsável da Empresa Contratante para realização do pagamento |
 | Data do Pagamento | Dados sobre Data do Pagamento |
 
-Possui as funções busca_pagamento() e confirma_pagamento(dados, valor).
+Possui as funções registra_pagamento(dados, valor) e cria_nota_fiscal(dados, valor, data).
 
 <br>
 
@@ -111,5 +108,5 @@ A Classe Nota Fiscal contém as informações do pagamento realizado.
 | -------- | ------- | 
 | Informações do Pagamento | Contém as informações do pagamento, como valor, dados do beneficiado, pagador |
 
-Possui a função busca_nota_fiscal(dados, valor).
+Possui a função nota_fiscal(dados, valor, data).
 <br>
