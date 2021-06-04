@@ -12,4 +12,4 @@ RA: 11.117.406-6
 
 ## Diagrama de Classes - Componentes
 
-<img src="https://github.com/patrickperson/EloFix/blob/main/CM002_Classe3.PNG" width="700">
+<img src="https://github.com/patrickperson/EloFix/blob/main/CM002_Classe4.PNG" width="700">
