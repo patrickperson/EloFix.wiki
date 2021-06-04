@@ -1,5 +1,9 @@
 ## Solicitação de Serviço de Manutenção
 
+Analisado e corrigido por todos os integrantes. 
+<br>
+Responsável da atividade:
+
 Jonathan Fellipe Francisco Batista
 <br>
 RA: 11.117.876-0
