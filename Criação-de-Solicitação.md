@@ -34,12 +34,14 @@ RA: 11.117.876-0
 
 | Ações do Ator | Ações do Sistema |
 | -------- | ------- | 
-| 1. Seleciona a opção de realizar uma nova solicitação; <br> 2. Preenche os dados para solicitação de serviço de manutenção; | 3. Verifica e exibe a consistência dos dados preenchidos; |
-| 4. Confirma a ação de envio da solicitação de serviço de manutenção; |5. Informa a confirmação do envio de serviço de manutenção; <br> 6. Realiza filtro de preferências e envia notificação de aceite para candidatas em potencial.|
+| 1. Seleciona a opção de realizar uma nova solicitação; | 2. Exibe formulário de Solicitação de Serviço de Manutenção |
+| 3. Preenche os dados para solicitação de serviço de manutenção; | 4. Verifica e exibe a consistência dos dados preenchidos; |
+| 5. Confirma a ação de envio da solicitação de serviço de manutenção; |6. Informa a confirmação do envio de serviço de manutenção; <br> 7. Realiza filtro de preferências e envia notificação de aceite para candidatas em potencial.|
 
 ### Fluxo Alternativo - Verifica inconsistência no preenchimento da Proposta de Serviço de Manutenção
 
 | Ações do Ator | Ações do Sistema |
 | -------- | ------- | 
-| 1. Seleciona a opção de realizar uma nova solicitação; <br> 2. Preenche os dados para solicitação de serviço de manutenção; | 3. Verifica e exibe a inconsistência dos dados preenchidos, solicitando correção; |
-| 4. Refaz o preenchimento, corrigindo os campos apontados como incorretos; | 5.  Verifica e exibe a inconsistência dos dados preenchidos, solicitando correção; | 6. Confirma a ação de envio da solicitação de serviço de manutenção; | 7. Informa a confirmação do envio de serviço de manutenção; <br> 8. Realiza filtro de preferências para empresa candidatas e envia notificação de aceite para candidatas em potencial; |
+| 1. Seleciona a opção de realizar uma nova solicitação; | 2. Exibe formulário de Solicitação de Serviço de Manutenção |
+| 3. Preenche os dados para solicitação de serviço de manutenção; | 4. Verifica e exibe a inconsistência dos dados preenchidos, solicitando correção; |
+| 5. Refaz o preenchimento, corrigindo os campos apontados como incorretos; | 6.  Verifica e exibe a inconsistência dos dados preenchidos, solicitando correção; | 7. Confirma a ação de envio da solicitação de serviço de manutenção; | 8. Informa a confirmação do envio de serviço de manutenção; <br> 9. Realiza filtro de preferências para empresa candidatas e envia notificação de aceite para candidatas em potencial; |
