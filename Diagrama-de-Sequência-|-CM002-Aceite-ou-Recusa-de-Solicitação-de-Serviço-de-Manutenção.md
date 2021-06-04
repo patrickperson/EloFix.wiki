@@ -26,4 +26,4 @@ RA: 11.117.406-6
 
 ## Diagrama de Sequência Completo
 
-<img src="https://github.com/patrickperson/EloFix/blob/main/CM002_Full3.PNG" width="1000">
+<img src="https://github.com/patrickperson/EloFix/blob/main/CM002_Full2.PNG" width="1000">
