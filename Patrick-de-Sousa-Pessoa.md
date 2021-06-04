@@ -1,4 +1,4 @@
-21 anos / Estagiário / Huawei Brasil- São Paulo/SP
+21 anos / Estagiário / TS Infraestrutura- São Paulo/SP
 <br>
 Formação: Engenharia Elétrica, ênfase em Computação (2021)/ FEI, São Bernardo do Campo, SP, Brasil.
 
@@ -16,7 +16,10 @@ Idiomas: Inglês, espanhol.
 ***
 
 ### Experiência Profissional:
-* Estagiário / Huawei Brasil / Período do emprego: dez. de 2020 – o momento
+* Estagiário / TS Infraestrutura / Período do emprego: abr. de 2021 - o momento
+<br>
+
+* Estagiário / Huawei Brasil / Período do emprego: dez. de 2020 – abr. de 2021
 <br>
 
 * Estagiário/ Scania Latin America / Período do emprego: fev. de 2020 – dez. de 2020
