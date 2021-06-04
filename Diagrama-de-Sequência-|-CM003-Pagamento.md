@@ -1,5 +1,9 @@
 ## Pagamento
 
+Analisado e corrigido por todos os integrantes. 
+<br>
+Responsável da atividade:
+
 Beatriz Barsocchi Testa
 <br>
 RA: 11.117.015-5
