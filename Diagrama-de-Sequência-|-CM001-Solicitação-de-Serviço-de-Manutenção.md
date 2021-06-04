@@ -22,10 +22,10 @@ Passo a passo:
 
 <br>
 
-<img src="https://github.com/patrickperson/EloFix/blob/main/solic_seq5.PNG" width="350">
+<img src="https://github.com/patrickperson/EloFix/blob/main/solic_seq7.PNG" width="350">
 
 ***
 
 ## Diagrama de Sequência Completo - Fluxo Principal
 
-<img src="https://github.com/patrickperson/EloFix/blob/main/solic_seq4.PNG" width="1000">
+<img src="https://github.com/patrickperson/EloFix/blob/main/solic_seq6.PNG" width="1000">
