@@ -47,4 +47,4 @@
 
 ## Diagrama de Pacotes
 
-* [Diagrama de Pacotes][https://github.com/patrickperson/EloFix/wiki/Diagrama-de-Pacotes]
+* [Diagrama de Pacotes](https://github.com/patrickperson/EloFix/wiki/Diagrama-de-Pacotes)
